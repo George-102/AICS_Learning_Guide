@@ -15,6 +15,11 @@ The book currently contains the following parts (if you have better ideas, or wo
 
 - **How to Use This Guide**: the book covers a great many resources, so I have written usage guides for readers with different amounts of free time and different learning goals.
 - **AICS Learning Plan**: a learning plan for the AI era of computer science, for reference only.
+- **Tools and Skills**: tools and skills are something universities rarely teach, yet they are essential for improving the efficiency of study and work.
+- **Fundamentals of Computer Science**: the fundamentals are the common foundation of every higher-level capability, and the part AI finds hardest to make up for you.
+- **Engineering Skills in the AI Era**: the abilities every computer science student needs in the AI era.
+- **Specializations**: go deep into one specific specialization.
+- **Career Development and Employment**: a technical skill and a job are not the same thing; many people can write code, but few can explain clearly what they have done and why they did it that way.
 
 ## Where the Journey Began
 

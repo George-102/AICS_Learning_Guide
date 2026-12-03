@@ -364,6 +364,24 @@
   background: var(--aics-glow);
 }
 
+#aics-night-sky {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.md-container {
+  position: relative;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #aics-night-sky {
+    display: none;
+  }
+}
+
 @media screen and (min-width: 76.25em) {
   .md-grid {
     max-width: 68rem;

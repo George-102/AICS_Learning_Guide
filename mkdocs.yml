@@ -129,7 +129,9 @@ plugins:
             数学基础: Mathematics
             微积分: Calculus
             线性代数: Linear Algebra
+            "MIT 18.06 Linear Algebra": "MIT 18.06 Linear Algebra"
             离散数学: Discrete Mathematics
+            "Stanford CS103": "Stanford CS103"
             概率论与数理统计: Probability and Statistics
             程序设计基础: Programming Basics
             C语言: C
@@ -221,8 +223,9 @@ nav:
   # 计算机科学基础
   - 数学基础:
       - 微积分: "数学基础/微积分.md"
-      - 线性代数: "数学基础/线性代数.md"
+      - "MIT 18.06 Linear Algebra": "数学基础/MIT 18.06 Linear Algebra.md"
       - 离散数学: "数学基础/离散数学.md"
+      - "Stanford CS103": "数学基础/Stanford CS103.md"
       - 概率论与数理统计: "数学基础/概率论与数理统计.md"
   - 程序设计基础:
       - C语言: "程序设计基础/C.md"
