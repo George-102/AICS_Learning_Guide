@@ -5,14 +5,14 @@
 - 所属大学：Stanford University
 - 课程全称：CS103 *Mathematical Foundations of Computing*（计算数学基础）
 - 授课教师：Sean Szumlanski（主讲）、Keith Schwarz（课程设计与前任主讲）
-- 先修要求：**CS106B / CS106X（编程抽象）为前置或同期课程**；数学上只要求高中数学代数，三角函数、复数、微积分、极限一概不涉及
+- 先修要求：官方 CS103 要求 CS106B / CS106X 或同等编程背景，可同期修读；本指南的自学适配只要求基础编程与递归能力。数学上只要求高中数学代数，三角函数、复数、微积分、极限一概不涉及
 - 编程语言：C++（部分习题需要用 Qt Creator 编写程序）
 - 课程难度：🌟🌟🌟🌟
 - 预计学时：约 120～150 小时（一学期 10 周，每周 3 次 80 分钟讲座 + 1 次习题课 + 一份习题集）
 
 CS103 是斯坦福计算机专业的"理论入门第一课"，也是很多人第一次真正学会**写数学证明**的地方。它回答的不是"怎么写出一个程序"，而是几个更根本的问题：计算的极限在哪里？是否存在原则上无法被任何算法解决的问题？为什么排序被认为比查找"更难"？而这一切的终点，直指数学与计算机科学中最大的开放问题——**P = NP**。
 
-课程的内容编排非常"正统且严谨"，可以清晰地切成三个阶段。**第一阶段是离散数学与证明**（第 0～13 讲）：从集合论出发，讲直接证明、反证法与逆否证明、命题逻辑、一阶逻辑与量词、函数（单射/满射/双射）、关系的性质、图的表示与遍历、鸽巢原理，最后以两部分数学归纳法收束。这一阶段的核心不是知识点本身，而是**证明写作的规范**——课程为此专门准备了《Guide to Proofs》《Proofwriting Checklist》《Guide to Negation》《Guide to Logic Translations》等一系列讲义，把"怎么想"和"怎么写"分开训练。**第二阶段是自动机与形式语言**（第 14～19 讲）：确定性与非确定性有限自动机（DFA / NFA）、子集构造法、正则表达式、正则语言的泵引理与 Myhill-Nerode 定理（用来证明某些语言**不是**正则的），以及上下文无关文法（CFG）与下推自动机。这一阶段开始把"计算"本身抽象成数学模型。**第三阶段（课程后半程）是可计算性与复杂性理论**：图灵机、可判定性与不可判定性（停机问题）、可归约性，以及 P、NP 与 NP 完全性——官方描述这门课时用的原话是"让你看到近 150 年来最令人惊叹、也最优美的数学结果"。
+课程的内容编排非常"正统且严谨"，可以清晰地切成三个阶段。**第一阶段是离散数学与证明**（第 0～13 讲）：从集合论出发，讲直接证明、反证法与逆否证明、命题逻辑、一阶逻辑与量词、函数（单射/满射/双射）、图的表示与遍历、鸽巢原理，最后以两部分数学归纳法收束。这一阶段的核心不是知识点本身，而是**证明写作的规范**——课程为此专门准备了《Guide to Proofs》《Proofwriting Checklist》《Guide to Negation》《Guide to Logic Translations》等一系列讲义，把"怎么想"和"怎么写"分开训练。**第二阶段是自动机与形式语言**（第 14～20 讲）：确定性与非确定性有限自动机（DFA / NFA）、子集构造法、正则表达式、正则语言的泵引理与 Myhill-Nerode 定理（用来证明某些语言**不是**正则的），以及上下文无关文法（CFG）与下推自动机。这一阶段开始把"计算"本身抽象成数学模型。**第三阶段是可计算性与复杂性理论**（第 21～27 讲）：图灵机、可判定性与不可判定性（停机问题）、可归约性，以及 P、NP 与 NP 完全性。官方课程描述明确包含可计算性、复杂性与 P = NP，而不是只讲到前 20 讲就结束。
 
 这门课最值得称道的地方在于它对**证明写作**的极致重视，这与国内绝大多数离散数学课程有着根本差异。国内教材（如 Rosen 的《离散数学及其应用》对应的中文课程）通常把重心放在概念与计算上，证明往往一笔带过；而 CS103 把"写出一份逻辑严密、结构清晰、没有废话的证明"当作一门手艺来教，每份习题集都要求用 LaTeX 排版成 PDF 提交（**不接受手写扫描件**），评分同时考察"直觉"（intuition）与"执行"（execution）：不仅要结论正确，中间每一步都要合法，符号不能晦涩，不能跑题。这种训练对日后读论文、写算法证明、乃至做系统设计论证都有长期回报。
 
@@ -20,7 +20,7 @@ CS103 是斯坦福计算机专业的"理论入门第一课"，也是很多人第
 
 ## 课程资源
 
-- 课程网站：[https://web.stanford.edu/class/cs103/](https://web.stanford.edu/class/cs103/)（当前学期主页，包含 Syllabus、讲义索引、习题集、期中复习与解答、习题课材料）
+- 课程网站：[https://web.stanford.edu/class/cs103/](https://web.stanford.edu/class/cs103/)（稳定入口，当前链接至 `cs103.1272` 归档，包含 Syllabus、讲义索引、习题集与习题课材料）
 - 课程视频：讲座录像通过 Canvas / Panopto 发布（需斯坦福账号）；对自学者而言，**讲座页面上的 PDF 幻灯片（Lecture Slides 与 Condensed Lecture Slides）是公开可下载的**，配合讲义阅读已足以自学
 - 核心讲义（全部公开，是本课最精华的免费资料）：
   - [Mathematical Prerequisites](https://web.stanford.edu/class/cs103/prereqs)：明确列出只需要"多项式乘法、等式变形、指数与对数、基本作图"这几项高中数学技能
@@ -32,7 +32,7 @@ CS103 是斯坦福计算机专业的"理论入门第一课"，也是很多人第
   - [Guide to Induction](https://web.stanford.edu/class/cs103/guide_to_induction)：归纳法（含强归纳与结构性归纳）
   - [Guide to the Subset Construction](https://web.stanford.edu/class/cs103/guide_to_the_subset_construction)、[Guide to Regular Expressions](https://web.stanford.edu/class/cs103/guide_to_regexes)、[Guide to State Elimination](https://web.stanford.edu/class/cs103/guide_to_state_elimination)、[Guide to the Myhill-Nerode Theorem](https://web.stanford.edu/class/cs103/guide_to_myhill_nerode)、[Guide to CFGs](https://web.stanford.edu/class/cs103/guide_to_cfgs)：自动机与形式语言部分的五份专题讲义
   - 四份 **Checklist**（Proofwriting / Discrete Structures / Induction / Logic Translation）：每写完一份证明就照着清单逐条打分，是自学时最有价值的"陪练"
-- 课程教材：课程以自编讲义为主，不强制绑定某本教材；经典配套参考书为 Kenneth H. Rosen, *Discrete Mathematics and Its Applications*（第 8 版，中文版《离散数学及其应用》，机械工业出版社），以及 Michael Sipser, *Introduction to the Theory of Computation*（第 3 版，中文版《计算理论导引》），后半程的自动机与可计算性部分与 Sipser 的章节几乎一一对应
+- 课程教材：课程以自编讲义为主，不强制绑定某本教材；经典配套参考书为 Kenneth H. Rosen, *Discrete Mathematics and Its Applications*（第 8 版，中文版《离散数学及其应用》，机械工业出版社），以及 Michael Sipser, *Introduction to the Theory of Computation*（第 3 版，中文版《计算理论导引》），后半程的自动机与可计算性主题与 Sipser 的相关章节高度对应
 - 课程作业：每学期 10 份 Problem Set，发布于周五下午、次周五截止；官网 Problem Sets 索引可逐份访问（习题 PDF 通常公开，解答部分需权限）
 - 课程考试：[Midterm Exam Logistics](https://web.stanford.edu/class/cs103/exam_logistics)、Midterm Practice Problems 与 Midterm Solutions（解答页需斯坦福账号）
 - 配套工具：[Truth Table Tool](https://web.stanford.edu/class/cs103/tools/truth-table-tool/)（真值表自动生成器，用来验证逻辑等价与量词否定）、[Overleaf](https://www.overleaf.com/)（LaTeX 在线编辑器，用于排版作业）
@@ -40,7 +40,7 @@ CS103 是斯坦福计算机专业的"理论入门第一课"，也是很多人第
 
 ## 讲次大纲
 
-以下为官方最近一个完整学期的 20 次讲座（第 0～19 讲）安排，覆盖课程前两个阶段的顺序；后半程的可计算性、复杂性理论与 P = NP 部分在后续讲座中展开。
+以下依据当前课程入口所链接的 `cs103.1272` 归档列出第 0～27 讲，共 28 讲。归档页面也提醒教师可能调整安排，因此下表用于理解主题顺序，不把讲次编号当作永久固定的课程承诺；实际学习以所选归档的 Syllabus 和讲义索引为准。
 
 | 讲次 | 主题 | 核心内容 |
 | --- | --- | --- |
@@ -64,6 +64,14 @@ CS103 是斯坦福计算机专业的"理论入门第一课"，也是很多人第
 | 17 | Regular Expressions | 正则表达式的语法与语义、与 DFA 的等价性、状态消去法 |
 | 18 | Nonregular Languages | 泵引理、Myhill-Nerode 定理：证明语言非正则 |
 | 19 | Context-Free Languages | 上下文无关文法、派生树、下推自动机、歧义性 |
+| 20 | Turing Machines I | 图灵机的形式定义、带、状态与计算过程 |
+| 21 | Turing Machines II | 图灵机编码、通用机与可计算性直觉 |
+| 22 | Turing Machines III | 图灵可识别语言、判定器与闭包性质 |
+| 23 | Unsolvable Problems I | 不可判定问题的归约与对角化思路 |
+| 24 | Unsolvable Problems II | 停机问题及归约证明的规范表达 |
+| 25 | Complexity Theory I | 时间复杂度类、P 与 NP 的定义 |
+| 26 | Complexity Theory II | NP 完全性、归约与 P = NP 问题 |
+| 27 | Future Directions | 计算理论后续方向与课程总结 |
 
 ## 学习建议
 
