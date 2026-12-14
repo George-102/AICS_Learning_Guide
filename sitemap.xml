@@ -2,1024 +2,1038 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>https://george-102.github.io/AICS_Learning_Guide/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/AI-CS%E5%AD%A6%E4%B9%A0%E8%A7%84%E5%88%92/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/ai-cs-learning-plan/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI-CS%E5%AD%A6%E4%B9%A0%E8%A7%84%E5%88%92/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI-CS%E5%AD%A6%E4%B9%A0%E8%A7%84%E5%88%92/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-cs-learning-plan/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-cs-learning-plan/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/user-guide/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/user-guide/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/user-guide/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/why-are-you-afraid-of-ai/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/why-are-you-afraid-of-ai/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/why-are-you-afraid-of-ai/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/Hugging-Face-LLM-Course/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/agent-engineering/agent-engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/Hugging-Face-LLM-Course/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/Hugging-Face-LLM-Course/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/agent-engineering/agent-engineering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/agent-engineering/agent-engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/AI%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2%E5%B7%A5%E7%A8%8B/AI%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2%E5%B7%A5%E7%A8%8B/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/ai-and-llm-foundations/Hugging-Face-LLM-Course/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2%E5%B7%A5%E7%A8%8B/AI%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2%E5%B7%A5%E7%A8%8B/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2%E5%B7%A5%E7%A8%8B/AI%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2%E5%B7%A5%E7%A8%8B/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-and-llm-foundations/Hugging-Face-LLM-Course/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-and-llm-foundations/Hugging-Face-LLM-Course/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/AI%E8%AF%84%E4%BC%B0%E4%B8%8E%E5%8F%AF%E8%A7%82%E6%B5%8B%E6%80%A7/AI%E8%AF%84%E4%BC%B0%E4%B8%8E%E5%8F%AF%E8%A7%82%E6%B5%8B%E6%80%A7/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/ai-and-llm-foundations/ai-and-llm-foundations/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E8%AF%84%E4%BC%B0%E4%B8%8E%E5%8F%AF%E8%A7%82%E6%B5%8B%E6%80%A7/AI%E8%AF%84%E4%BC%B0%E4%B8%8E%E5%8F%AF%E8%A7%82%E6%B5%8B%E6%80%A7/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%AF%84%E4%BC%B0%E4%B8%8E%E5%8F%AF%E8%A7%82%E6%B5%8B%E6%80%A7/AI%E8%AF%84%E4%BC%B0%E4%B8%8E%E5%8F%AF%E8%A7%82%E6%B5%8B%E6%80%A7/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-and-llm-foundations/ai-and-llm-foundations/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-and-llm-foundations/ai-and-llm-foundations/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/AI%E8%BE%85%E5%8A%A9%E5%AD%A6%E4%B9%A0/AI%E8%BE%85%E5%8A%A9%E5%AD%A6%E4%B9%A0/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/ai-and-machine-learning/ai-and-machine-learning/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E8%BE%85%E5%8A%A9%E5%AD%A6%E4%B9%A0/AI%E8%BE%85%E5%8A%A9%E5%AD%A6%E4%B9%A0/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%BE%85%E5%8A%A9%E5%AD%A6%E4%B9%A0/AI%E8%BE%85%E5%8A%A9%E5%AD%A6%E4%B9%A0/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-and-machine-learning/ai-and-machine-learning/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-and-machine-learning/ai-and-machine-learning/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/ai-and-machine-learning/easy-rl/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-and-machine-learning/easy-rl/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-and-machine-learning/easy-rl/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/GitHub-Copilot-CLI/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/ai-application-deployment-engineering/ai-application-deployment-engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/GitHub-Copilot-CLI/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/GitHub-Copilot-CLI/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-application-deployment-engineering/ai-application-deployment-engineering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-application-deployment-engineering/ai-application-deployment-engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/GitHub-Copilot-App/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/ai-assisted-learning/ai-assisted-learning/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/GitHub-Copilot-App/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/GitHub-Copilot-App/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-assisted-learning/ai-assisted-learning/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-assisted-learning/ai-assisted-learning/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/harness-engineering/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/ai-assisted-software-development/GitHub-Copilot-App/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/harness-engineering/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/harness-engineering/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-assisted-software-development/GitHub-Copilot-App/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-assisted-software-development/GitHub-Copilot-App/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/easy-rl/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/ai-assisted-software-development/harness-engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/easy-rl/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/easy-rl/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-assisted-software-development/harness-engineering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-assisted-software-development/harness-engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/ai-assisted-software-engineering/GitHub-Copilot-CLI/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-assisted-software-engineering/GitHub-Copilot-CLI/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-assisted-software-engineering/GitHub-Copilot-CLI/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/ai-assisted-software-engineering/ai-assisted-software-engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-assisted-software-engineering/ai-assisted-software-engineering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-assisted-software-engineering/ai-assisted-software-engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/Generative-AI-for-Beginners/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/ai-evaluation-and-observability/ai-evaluation-and-observability/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/Generative-AI-for-Beginners/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/Generative-AI-for-Beginners/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-evaluation-and-observability/ai-evaluation-and-observability/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-evaluation-and-observability/ai-evaluation-and-observability/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/career-path-awareness/career-path-awareness/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/career-path-awareness/career-path-awareness/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/career-path-awareness/career-path-awareness/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E5%AE%9E%E4%B9%A0%E4%B8%8E%E6%B1%82%E8%81%8C%E5%87%86%E5%A4%87/%E5%AE%9E%E4%B9%A0%E4%B8%8E%E6%B1%82%E8%81%8C%E5%87%86%E5%A4%87/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/compilers-and-programming-languages/PKU-Minic-Compiler-Practice/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%AE%9E%E4%B9%A0%E4%B8%8E%E6%B1%82%E8%81%8C%E5%87%86%E5%A4%87/%E5%AE%9E%E4%B9%A0%E4%B8%8E%E6%B1%82%E8%81%8C%E5%87%86%E5%A4%87/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%AE%9E%E4%B9%A0%E4%B8%8E%E6%B1%82%E8%81%8C%E5%87%86%E5%A4%87/%E5%AE%9E%E4%B9%A0%E4%B8%8E%E6%B1%82%E8%81%8C%E5%87%86%E5%A4%87/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/compilers-and-programming-languages/PKU-Minic-Compiler-Practice/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/compilers-and-programming-languages/PKU-Minic-Compiler-Practice/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Docker/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/compilers-and-programming-languages/part-1-programming-language-design/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Docker/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Docker/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/compilers-and-programming-languages/part-1-programming-language-design/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/compilers-and-programming-languages/part-1-programming-language-design/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Markdown/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/compilers-and-programming-languages/part-2-compiler-principles/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Markdown/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Markdown/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/compilers-and-programming-languages/part-2-compiler-principles/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/compilers-and-programming-languages/part-2-compiler-principles/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Shell/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/computational-theory/computational-theory/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Shell/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Shell/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/computational-theory/computational-theory/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/computational-theory/computational-theory/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/VimOrEmacs/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/computational-theory-and-ai-foundations/ai-foundations/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/VimOrEmacs/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/VimOrEmacs/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/computational-theory-and-ai-foundations/ai-foundations/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/computational-theory-and-ai-foundations/ai-foundations/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/git/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/computer-graphics-and-game-development/computer-graphics-and-game-development/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/git/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/git/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/computer-graphics-and-game-development/computer-graphics-and-game-development/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/computer-graphics-and-game-development/computer-graphics-and-game-development/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/latex/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/computer-networks/Stanford-CS144/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/latex/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/latex/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/computer-networks/Stanford-CS144/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/computer-networks/Stanford-CS144/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E5%AD%A6%E4%BC%9A%E6%8F%90%E9%97%AE/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/computer-networks/computer-networks/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E5%AD%A6%E4%BC%9A%E6%8F%90%E9%97%AE/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E5%AD%A6%E4%BC%9A%E6%8F%90%E9%97%AE/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/computer-networks/computer-networks/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/computer-networks/computer-networks/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E4%B8%8E%E7%BC%96%E8%BE%91%E5%99%A8/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/computer-networks-and-information-security/computer-networks-and-information-security/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E4%B8%8E%E7%BC%96%E8%BE%91%E5%99%A8/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E4%B8%8E%E7%BC%96%E8%BE%91%E5%99%A8/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/computer-networks-and-information-security/computer-networks-and-information-security/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/computer-networks-and-information-security/computer-networks-and-information-security/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9A%84%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7%E9%93%BE/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/computer-systems/computer-systems/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9A%84%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7%E9%93%BE/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9A%84%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7%E9%93%BE/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/computer-systems/computer-systems/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/computer-systems/computer-systems/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E9%AD%94%E6%B3%95/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/computer-vision/computer-vision/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E9%AD%94%E6%B3%95/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E9%AD%94%E6%B3%95/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/computer-vision/computer-vision/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/computer-vision/computer-vision/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%8A%80%E6%9C%AF%E6%B2%9F%E9%80%9A%E4%B8%8E%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C/%E6%8A%80%E6%9C%AF%E6%B2%9F%E9%80%9A%E4%B8%8E%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/data-science-and-big-data/data-science-and-big-data/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%8A%80%E6%9C%AF%E6%B2%9F%E9%80%9A%E4%B8%8E%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C/%E6%8A%80%E6%9C%AF%E6%B2%9F%E9%80%9A%E4%B8%8E%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%8A%80%E6%9C%AF%E6%B2%9F%E9%80%9A%E4%B8%8E%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C/%E6%8A%80%E6%9C%AF%E6%B2%9F%E9%80%9A%E4%B8%8E%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/data-science-and-big-data/data-science-and-big-data/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/data-science-and-big-data/data-science-and-big-data/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0%E4%B8%8E%E8%81%8C%E4%B8%9A%E6%88%90%E9%95%BF/%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0%E4%B8%8E%E8%81%8C%E4%B8%9A%E6%88%90%E9%95%BF/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/data-structures-and-algorithms/CS61B-Data-Structures/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0%E4%B8%8E%E8%81%8C%E4%B8%9A%E6%88%90%E9%95%BF/%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0%E4%B8%8E%E8%81%8C%E4%B8%9A%E6%88%90%E9%95%BF/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0%E4%B8%8E%E8%81%8C%E4%B8%9A%E6%88%90%E9%95%BF/%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0%E4%B8%8E%E8%81%8C%E4%B8%9A%E6%88%90%E9%95%BF/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/data-structures-and-algorithms/CS61B-Data-Structures/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/data-structures-and-algorithms/CS61B-Data-Structures/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B/Context-Engineering/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/data-structures-and-algorithms/hello-algo/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B/Context-Engineering/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B/Context-Engineering/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/data-structures-and-algorithms/hello-algo/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/data-structures-and-algorithms/hello-algo/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B/Prompt-Engineering/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/data-structures-and-algorithms/oi-wiki/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B/Prompt-Engineering/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B/Prompt-Engineering/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/data-structures-and-algorithms/oi-wiki/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/data-structures-and-algorithms/oi-wiki/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/MIT6.1810-Operating-System-Engineering/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/database-systems/CMU15-445-Database-Systems/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/MIT6.1810-Operating-System-Engineering/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/MIT6.1810-Operating-System-Engineering/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/database-systems/CMU15-445-Database-Systems/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/database-systems/CMU15-445-Database-Systems/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/database-systems/database-systems/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/database-systems/database-systems/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/database-systems/database-systems/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/CS61C-Computer-Organization/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/digital-logic-and-computer-organization/CS61C-Computer-Organization/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/CS61C-Computer-Organization/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/CS61C-Computer-Organization/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/digital-logic-and-computer-organization/CS61C-Computer-Organization/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/digital-logic-and-computer-organization/CS61C-Computer-Organization/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/Nand2Tetris/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/digital-logic-and-computer-organization/Nand2Tetris/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/Nand2Tetris/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/Nand2Tetris/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/digital-logic-and-computer-organization/Nand2Tetris/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/digital-logic-and-computer-organization/Nand2Tetris/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/digital-logic-and-computer-organization/digital-logic/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/digital-logic-and-computer-organization/digital-logic/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/digital-logic-and-computer-organization/digital-logic/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%98%AF%E6%80%8E%E6%A0%B7%E8%B7%91%E8%B5%B7%E6%9D%A5%E7%9A%84/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/digital-logic-and-computer-organization/how-computers-work/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%98%AF%E6%80%8E%E6%A0%B7%E8%B7%91%E8%B5%B7%E6%9D%A5%E7%9A%84/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%98%AF%E6%80%8E%E6%A0%B7%E8%B7%91%E8%B5%B7%E6%9D%A5%E7%9A%84/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/digital-logic-and-computer-organization/how-computers-work/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/digital-logic-and-computer-organization/how-computers-work/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/MIT%2018.06%20Linear%20Algebra/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/distributed-systems-and-cloud-computing/distributed-systems-and-cloud-computing/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/MIT%2018.06%20Linear%20Algebra/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/MIT%2018.06%20Linear%20Algebra/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/distributed-systems-and-cloud-computing/distributed-systems-and-cloud-computing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/distributed-systems-and-cloud-computing/distributed-systems-and-cloud-computing/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/Stanford%20CS103/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/internships-and-job-search-preparation/internships-and-job-search-preparation/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/Stanford%20CS103/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/Stanford%20CS103/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/internships-and-job-search-preparation/internships-and-job-search-preparation/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/internships-and-job-search-preparation/internships-and-job-search-preparation/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E5%BE%AE%E7%A7%AF%E5%88%86/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/lifelong-learning-and-career-growth/lifelong-learning-and-career-growth/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/lifelong-learning-and-career-growth/lifelong-learning-and-career-growth/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/lifelong-learning-and-career-growth/lifelong-learning-and-career-growth/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/llm-application-development/Generative-AI-for-Beginners/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/llm-application-development/Generative-AI-for-Beginners/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/llm-application-development/Generative-AI-for-Beginners/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/llm-application-development/llm-application-development/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/llm-application-development/llm-application-development/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/llm-application-development/llm-application-development/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/CMU15-445-Database-Systems/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/mathematics/MIT-18.06-Linear-Algebra/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/CMU15-445-Database-Systems/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/CMU15-445-Database-Systems/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/mathematics/MIT-18.06-Linear-Algebra/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/mathematics/MIT-18.06-Linear-Algebra/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/mathematics/Stanford-CS103/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/mathematics/Stanford-CS103/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/mathematics/Stanford-CS103/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%A4%A7%E6%95%B0%E6%8D%AE/%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%A4%A7%E6%95%B0%E6%8D%AE/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/mathematics/calculus/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%A4%A7%E6%95%B0%E6%8D%AE/%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%A4%A7%E6%95%B0%E6%8D%AE/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%A4%A7%E6%95%B0%E6%8D%AE/%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%A4%A7%E6%95%B0%E6%8D%AE/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/mathematics/calculus/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/mathematics/calculus/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/CS61B-Data-Structures/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/mathematics/discrete-mathematics/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/CS61B-Data-Structures/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/CS61B-Data-Structures/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/mathematics/discrete-mathematics/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/mathematics/discrete-mathematics/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/hello-algo/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/mathematics/probability-and-statistics/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/hello-algo/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/hello-algo/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/mathematics/probability-and-statistics/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/mathematics/probability-and-statistics/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/oi-wiki/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/natural-language-processing/natural-language-processing/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/oi-wiki/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/oi-wiki/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/natural-language-processing/natural-language-processing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/natural-language-processing/natural-language-processing/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E7%A8%8B/%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E7%A8%8B/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/operating-systems/MIT6.1810-Operating-System-Engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E7%A8%8B/%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E7%A8%8B/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E7%A8%8B/%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E7%A8%8B/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/operating-systems/MIT6.1810-Operating-System-Engineering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/operating-systems/MIT6.1810-Operating-System-Engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8E%E8%87%AA%E4%B8%BB%E7%B3%BB%E7%BB%9F/%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8E%E8%87%AA%E4%B8%BB%E7%B3%BB%E7%BB%9F/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/operating-systems/operating-systems/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8E%E8%87%AA%E4%B8%BB%E7%B3%BB%E7%BB%9F/%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8E%E8%87%AA%E4%B8%BB%E7%B3%BB%E7%BB%9F/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8E%E8%87%AA%E4%B8%BB%E7%B3%BB%E7%BB%9F/%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8E%E8%87%AA%E4%B8%BB%E7%B3%BB%E7%BB%9F/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/operating-systems/operating-systems/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/operating-systems/operating-systems/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E6%A3%80%E7%B4%A2%E5%A2%9E%E5%BC%BA%E7%94%9F%E6%88%90%E4%B8%8E%E7%9F%A5%E8%AF%86%E5%B7%A5%E7%A8%8B/RAG%E4%B8%8E%E7%9F%A5%E8%AF%86%E5%B7%A5%E7%A8%8B/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/programming-basics/C/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%A3%80%E7%B4%A2%E5%A2%9E%E5%BC%BA%E7%94%9F%E6%88%90%E4%B8%8E%E7%9F%A5%E8%AF%86%E5%B7%A5%E7%A8%8B/RAG%E4%B8%8E%E7%9F%A5%E8%AF%86%E5%B7%A5%E7%A8%8B/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%A3%80%E7%B4%A2%E5%A2%9E%E5%BC%BA%E7%94%9F%E6%88%90%E4%B8%8E%E7%9F%A5%E8%AF%86%E5%B7%A5%E7%A8%8B/RAG%E4%B8%8E%E7%9F%A5%E8%AF%86%E5%B7%A5%E7%A8%8B/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/programming-basics/C/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/programming-basics/C/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E7%A7%91%E7%A0%94%E4%B8%8E%E5%AD%A6%E6%9C%AF%E5%8F%91%E5%B1%95/%E7%A7%91%E7%A0%94%E4%B8%8E%E5%AD%A6%E6%9C%AF%E5%8F%91%E5%B1%95/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/project-experience-and-portfolio/project-experience-and-portfolio/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E7%A7%91%E7%A0%94%E4%B8%8E%E5%AD%A6%E6%9C%AF%E5%8F%91%E5%B1%95/%E7%A7%91%E7%A0%94%E4%B8%8E%E5%AD%A6%E6%9C%AF%E5%8F%91%E5%B1%95/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E7%A7%91%E7%A0%94%E4%B8%8E%E5%AD%A6%E6%9C%AF%E5%8F%91%E5%B1%95/%E7%A7%91%E7%A0%94%E4%B8%8E%E5%AD%A6%E6%9C%AF%E5%8F%91%E5%B1%95/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/project-experience-and-portfolio/project-experience-and-portfolio/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/project-experience-and-portfolio/project-experience-and-portfolio/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80/C/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/prompt-engineering/Context-Engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80/C/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80/C/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/prompt-engineering/Context-Engineering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/prompt-engineering/Context-Engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/PKU-Minic-Compiler-Practice/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/prompt-engineering/Prompt-Engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/PKU-Minic-Compiler-Practice/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/PKU-Minic-Compiler-Practice/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/prompt-engineering/Prompt-Engineering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/prompt-engineering/Prompt-Engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/%E4%B8%8A%E7%AF%87-%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E8%AF%AD%E8%A8%80%E7%9A%84%E8%AE%BE%E8%AE%A1/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/rag-and-knowledge-engineering/rag-and-knowledge-engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/%E4%B8%8A%E7%AF%87-%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E8%AF%AD%E8%A8%80%E7%9A%84%E8%AE%BE%E8%AE%A1/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/%E4%B8%8A%E7%AF%87-%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E8%AF%AD%E8%A8%80%E7%9A%84%E8%AE%BE%E8%AE%A1/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/rag-and-knowledge-engineering/rag-and-knowledge-engineering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/rag-and-knowledge-engineering/rag-and-knowledge-engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/%E4%B8%8B%E7%AF%87-%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/research-and-academic-development/research-and-academic-development/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/%E4%B8%8B%E7%AF%87-%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/%E4%B8%8B%E7%AF%87-%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/research-and-academic-development/research-and-academic-development/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/research-and-academic-development/research-and-academic-development/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E8%81%8C%E4%B8%9A%E6%96%B9%E5%90%91%E8%AE%A4%E7%9F%A5/%E8%81%8C%E4%B8%9A%E6%96%B9%E5%90%91%E8%AE%A4%E7%9F%A5/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/robotics-and-autonomous-systems/robotics-and-autonomous-systems/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%81%8C%E4%B8%9A%E6%96%B9%E5%90%91%E8%AE%A4%E7%9F%A5/%E8%81%8C%E4%B8%9A%E6%96%B9%E5%90%91%E8%AE%A4%E7%9F%A5/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%81%8C%E4%B8%9A%E6%96%B9%E5%90%91%E8%AE%A4%E7%9F%A5/%E8%81%8C%E4%B8%9A%E6%96%B9%E5%90%91%E8%AE%A4%E7%9F%A5/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/robotics-and-autonomous-systems/robotics-and-autonomous-systems/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/robotics-and-autonomous-systems/robotics-and-autonomous-systems/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E8%87%AA%E6%88%91%E9%9D%A9%E6%96%B0/%E8%87%AA%E6%88%91%E9%9D%A9%E6%96%B0/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/self-improvement/self-improvement/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%87%AA%E6%88%91%E9%9D%A9%E6%96%B0/%E8%87%AA%E6%88%91%E9%9D%A9%E6%96%B0/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%87%AA%E6%88%91%E9%9D%A9%E6%96%B0/%E8%87%AA%E6%88%91%E9%9D%A9%E6%96%B0/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/self-improvement/self-improvement/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/self-improvement/self-improvement/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86/%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/software-engineering/Berkeley-CS169/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86/%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86/%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/software-engineering/Berkeley-CS169/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/software-engineering/Berkeley-CS169/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E4%B8%8E%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E4%B8%8E%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/software-engineering/MIT6.031-Software-Construction/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E4%B8%8E%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E4%B8%8E%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E4%B8%8E%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E4%B8%8E%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/software-engineering/MIT6.031-Software-Construction/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/software-engineering/MIT6.031-Software-Construction/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/software-engineering/modern-software-engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/software-engineering/modern-software-engineering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/software-engineering/modern-software-engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/Stanford-CS144/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/software-engineering-and-application-development/software-engineering-and-application-development/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/Stanford-CS144/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/Stanford-CS144/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/software-engineering-and-application-development/software-engineering-and-application-development/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/software-engineering-and-application-development/software-engineering-and-application-development/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/technical-communication-and-teamwork/technical-communication-and-teamwork/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/technical-communication-and-teamwork/technical-communication-and-teamwork/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/technical-communication-and-teamwork/technical-communication-and-teamwork/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E4%B8%8E%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E4%B8%8E%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/Docker/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E4%B8%8E%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E4%B8%8E%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E4%B8%8E%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E4%B8%8E%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/Docker/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/Docker/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/Markdown/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/Markdown/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/Markdown/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/Shell/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/Shell/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/Shell/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA%E4%B8%8E%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/VimOrEmacs/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA%E4%B8%8E%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA%E4%B8%8E%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/VimOrEmacs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/VimOrEmacs/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Berkeley-CS169/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/development-environments-and-editors/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Berkeley-CS169/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Berkeley-CS169/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/development-environments-and-editors/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/development-environments-and-editors/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/MIT6.031-Software%20Construction/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/git/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/MIT6.031-Software%20Construction/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/MIT6.031-Software%20Construction/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/git/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/git/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/%E7%8E%B0%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/latex/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/%E7%8E%B0%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/%E7%8E%B0%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/latex/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/latex/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/learning-to-ask/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/learning-to-ask/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/learning-to-ask/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/%E9%A1%B9%E7%9B%AE%E7%BB%8F%E9%AA%8C%E4%B8%8E%E4%BD%9C%E5%93%81%E9%9B%86/%E9%A1%B9%E7%9B%AE%E7%BB%8F%E9%AA%8C%E4%B8%8E%E4%BD%9C%E5%93%81%E9%9B%86/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/magic/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E9%A1%B9%E7%9B%AE%E7%BB%8F%E9%AA%8C%E4%B8%8E%E4%BD%9C%E5%93%81%E9%9B%86/%E9%A1%B9%E7%9B%AE%E7%BB%8F%E9%AA%8C%E4%B8%8E%E4%BD%9C%E5%93%81%E9%9B%86/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E9%A1%B9%E7%9B%AE%E7%BB%8F%E9%AA%8C%E4%B8%8E%E4%BD%9C%E5%93%81%E9%9B%86/%E9%A1%B9%E7%9B%AE%E7%BB%8F%E9%AA%8C%E4%B8%8E%E4%BD%9C%E5%93%81%E9%9B%86/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/magic/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/magic/"/>
+    </url>
+    <url>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/programming-language-toolchains/</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/programming-language-toolchains/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/programming-language-toolchains/"/>
     </url>
     <url>
         <loc>https://george-102.github.io/AICS_Learning_Guide/en/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/"/>
         <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/AI-CS%E5%AD%A6%E4%B9%A0%E8%A7%84%E5%88%92/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/ai-cs-learning-plan/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI-CS%E5%AD%A6%E4%B9%A0%E8%A7%84%E5%88%92/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI-CS%E5%AD%A6%E4%B9%A0%E8%A7%84%E5%88%92/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-cs-learning-plan/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-cs-learning-plan/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/user-guide/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/user-guide/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/user-guide/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/why-are-you-afraid-of-ai/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/why-are-you-afraid-of-ai/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/why-are-you-afraid-of-ai/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/Hugging-Face-LLM-Course/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/agent-engineering/agent-engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/Hugging-Face-LLM-Course/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E4%B8%8ELLM%E5%9F%BA%E7%A1%80/Hugging-Face-LLM-Course/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/agent-engineering/agent-engineering/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/agent-engineering/agent-engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/AI%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2%E5%B7%A5%E7%A8%8B/AI%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2%E5%B7%A5%E7%A8%8B/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/ai-and-llm-foundations/Hugging-Face-LLM-Course/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2%E5%B7%A5%E7%A8%8B/AI%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2%E5%B7%A5%E7%A8%8B/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2%E5%B7%A5%E7%A8%8B/AI%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2%E5%B7%A5%E7%A8%8B/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-and-llm-foundations/Hugging-Face-LLM-Course/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-and-llm-foundations/Hugging-Face-LLM-Course/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%AF%84%E4%BC%B0%E4%B8%8E%E5%8F%AF%E8%A7%82%E6%B5%8B%E6%80%A7/AI%E8%AF%84%E4%BC%B0%E4%B8%8E%E5%8F%AF%E8%A7%82%E6%B5%8B%E6%80%A7/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/ai-and-llm-foundations/ai-and-llm-foundations/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%AF%84%E4%BC%B0%E4%B8%8E%E5%8F%AF%E8%A7%82%E6%B5%8B%E6%80%A7/AI%E8%AF%84%E4%BC%B0%E4%B8%8E%E5%8F%AF%E8%A7%82%E6%B5%8B%E6%80%A7/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E8%AF%84%E4%BC%B0%E4%B8%8E%E5%8F%AF%E8%A7%82%E6%B5%8B%E6%80%A7/AI%E8%AF%84%E4%BC%B0%E4%B8%8E%E5%8F%AF%E8%A7%82%E6%B5%8B%E6%80%A7/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-and-llm-foundations/ai-and-llm-foundations/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-and-llm-foundations/ai-and-llm-foundations/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%BE%85%E5%8A%A9%E5%AD%A6%E4%B9%A0/AI%E8%BE%85%E5%8A%A9%E5%AD%A6%E4%B9%A0/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/ai-and-machine-learning/ai-and-machine-learning/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%BE%85%E5%8A%A9%E5%AD%A6%E4%B9%A0/AI%E8%BE%85%E5%8A%A9%E5%AD%A6%E4%B9%A0/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E8%BE%85%E5%8A%A9%E5%AD%A6%E4%B9%A0/AI%E8%BE%85%E5%8A%A9%E5%AD%A6%E4%B9%A0/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-and-machine-learning/ai-and-machine-learning/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-and-machine-learning/ai-and-machine-learning/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/ai-and-machine-learning/easy-rl/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-and-machine-learning/easy-rl/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-and-machine-learning/easy-rl/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/GitHub-Copilot-CLI/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/ai-application-deployment-engineering/ai-application-deployment-engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/GitHub-Copilot-CLI/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/GitHub-Copilot-CLI/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-application-deployment-engineering/ai-application-deployment-engineering/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-application-deployment-engineering/ai-application-deployment-engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/GitHub-Copilot-App/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/ai-assisted-learning/ai-assisted-learning/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/GitHub-Copilot-App/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/GitHub-Copilot-App/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-assisted-learning/ai-assisted-learning/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-assisted-learning/ai-assisted-learning/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/harness-engineering/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/ai-assisted-software-development/GitHub-Copilot-App/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/harness-engineering/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/AI%E8%BE%85%E5%8A%A9%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/harness-engineering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-assisted-software-development/GitHub-Copilot-App/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-assisted-software-development/GitHub-Copilot-App/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/easy-rl/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/ai-assisted-software-development/harness-engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/easy-rl/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/easy-rl/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-assisted-software-development/harness-engineering/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-assisted-software-development/harness-engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/ai-assisted-software-engineering/GitHub-Copilot-CLI/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-assisted-software-engineering/GitHub-Copilot-CLI/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-assisted-software-engineering/GitHub-Copilot-CLI/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/ai-assisted-software-engineering/ai-assisted-software-engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8E%E4%BA%91%E8%AE%A1%E7%AE%97/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-assisted-software-engineering/ai-assisted-software-engineering/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-assisted-software-engineering/ai-assisted-software-engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/Generative-AI-for-Beginners/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/ai-evaluation-and-observability/ai-evaluation-and-observability/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/Generative-AI-for-Beginners/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/Generative-AI-for-Beginners/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/ai-evaluation-and-observability/ai-evaluation-and-observability/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/ai-evaluation-and-observability/ai-evaluation-and-observability/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/career-path-awareness/career-path-awareness/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/career-path-awareness/career-path-awareness/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/career-path-awareness/career-path-awareness/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E5%AE%9E%E4%B9%A0%E4%B8%8E%E6%B1%82%E8%81%8C%E5%87%86%E5%A4%87/%E5%AE%9E%E4%B9%A0%E4%B8%8E%E6%B1%82%E8%81%8C%E5%87%86%E5%A4%87/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/compilers-and-programming-languages/PKU-Minic-Compiler-Practice/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%AE%9E%E4%B9%A0%E4%B8%8E%E6%B1%82%E8%81%8C%E5%87%86%E5%A4%87/%E5%AE%9E%E4%B9%A0%E4%B8%8E%E6%B1%82%E8%81%8C%E5%87%86%E5%A4%87/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%AE%9E%E4%B9%A0%E4%B8%8E%E6%B1%82%E8%81%8C%E5%87%86%E5%A4%87/%E5%AE%9E%E4%B9%A0%E4%B8%8E%E6%B1%82%E8%81%8C%E5%87%86%E5%A4%87/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/compilers-and-programming-languages/PKU-Minic-Compiler-Practice/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/compilers-and-programming-languages/PKU-Minic-Compiler-Practice/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Docker/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/compilers-and-programming-languages/part-1-programming-language-design/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Docker/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Docker/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/compilers-and-programming-languages/part-1-programming-language-design/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/compilers-and-programming-languages/part-1-programming-language-design/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Markdown/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/compilers-and-programming-languages/part-2-compiler-principles/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Markdown/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Markdown/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/compilers-and-programming-languages/part-2-compiler-principles/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/compilers-and-programming-languages/part-2-compiler-principles/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Shell/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/computational-theory/computational-theory/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Shell/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/Shell/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/computational-theory/computational-theory/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/computational-theory/computational-theory/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/VimOrEmacs/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/computational-theory-and-ai-foundations/ai-foundations/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/VimOrEmacs/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/VimOrEmacs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/computational-theory-and-ai-foundations/ai-foundations/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/computational-theory-and-ai-foundations/ai-foundations/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/git/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/computer-graphics-and-game-development/computer-graphics-and-game-development/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/git/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/git/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/computer-graphics-and-game-development/computer-graphics-and-game-development/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/computer-graphics-and-game-development/computer-graphics-and-game-development/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/latex/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/computer-networks/Stanford-CS144/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/latex/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/latex/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/computer-networks/Stanford-CS144/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/computer-networks/Stanford-CS144/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E5%AD%A6%E4%BC%9A%E6%8F%90%E9%97%AE/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/computer-networks/computer-networks/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E5%AD%A6%E4%BC%9A%E6%8F%90%E9%97%AE/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E5%AD%A6%E4%BC%9A%E6%8F%90%E9%97%AE/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/computer-networks/computer-networks/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/computer-networks/computer-networks/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E4%B8%8E%E7%BC%96%E8%BE%91%E5%99%A8/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/computer-networks-and-information-security/computer-networks-and-information-security/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E4%B8%8E%E7%BC%96%E8%BE%91%E5%99%A8/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E4%B8%8E%E7%BC%96%E8%BE%91%E5%99%A8/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/computer-networks-and-information-security/computer-networks-and-information-security/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/computer-networks-and-information-security/computer-networks-and-information-security/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9A%84%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7%E9%93%BE/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/computer-systems/computer-systems/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9A%84%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7%E9%93%BE/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9A%84%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7%E9%93%BE/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/computer-systems/computer-systems/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/computer-systems/computer-systems/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E9%AD%94%E6%B3%95/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/computer-vision/computer-vision/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E9%AD%94%E6%B3%95/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E5%B7%A5%E5%85%B7%E5%92%8C%E6%8A%80%E8%83%BD/%E9%AD%94%E6%B3%95/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/computer-vision/computer-vision/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/computer-vision/computer-vision/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%8A%80%E6%9C%AF%E6%B2%9F%E9%80%9A%E4%B8%8E%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C/%E6%8A%80%E6%9C%AF%E6%B2%9F%E9%80%9A%E4%B8%8E%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/data-science-and-big-data/data-science-and-big-data/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%8A%80%E6%9C%AF%E6%B2%9F%E9%80%9A%E4%B8%8E%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C/%E6%8A%80%E6%9C%AF%E6%B2%9F%E9%80%9A%E4%B8%8E%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%8A%80%E6%9C%AF%E6%B2%9F%E9%80%9A%E4%B8%8E%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C/%E6%8A%80%E6%9C%AF%E6%B2%9F%E9%80%9A%E4%B8%8E%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/data-science-and-big-data/data-science-and-big-data/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/data-science-and-big-data/data-science-and-big-data/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0%E4%B8%8E%E8%81%8C%E4%B8%9A%E6%88%90%E9%95%BF/%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0%E4%B8%8E%E8%81%8C%E4%B8%9A%E6%88%90%E9%95%BF/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/data-structures-and-algorithms/CS61B-Data-Structures/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0%E4%B8%8E%E8%81%8C%E4%B8%9A%E6%88%90%E9%95%BF/%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0%E4%B8%8E%E8%81%8C%E4%B8%9A%E6%88%90%E9%95%BF/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0%E4%B8%8E%E8%81%8C%E4%B8%9A%E6%88%90%E9%95%BF/%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0%E4%B8%8E%E8%81%8C%E4%B8%9A%E6%88%90%E9%95%BF/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/data-structures-and-algorithms/CS61B-Data-Structures/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/data-structures-and-algorithms/CS61B-Data-Structures/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B/Context-Engineering/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/data-structures-and-algorithms/hello-algo/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B/Context-Engineering/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B/Context-Engineering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/data-structures-and-algorithms/hello-algo/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/data-structures-and-algorithms/hello-algo/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B/Prompt-Engineering/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/data-structures-and-algorithms/oi-wiki/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B/Prompt-Engineering/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B/Prompt-Engineering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/data-structures-and-algorithms/oi-wiki/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/data-structures-and-algorithms/oi-wiki/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/MIT6.1810-Operating-System-Engineering/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/database-systems/CMU15-445-Database-Systems/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/MIT6.1810-Operating-System-Engineering/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/MIT6.1810-Operating-System-Engineering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/database-systems/CMU15-445-Database-Systems/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/database-systems/CMU15-445-Database-Systems/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/database-systems/database-systems/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/database-systems/database-systems/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/database-systems/database-systems/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/CS61C-Computer-Organization/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/digital-logic-and-computer-organization/CS61C-Computer-Organization/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/CS61C-Computer-Organization/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/CS61C-Computer-Organization/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/digital-logic-and-computer-organization/CS61C-Computer-Organization/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/digital-logic-and-computer-organization/CS61C-Computer-Organization/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/Nand2Tetris/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/digital-logic-and-computer-organization/Nand2Tetris/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/Nand2Tetris/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/Nand2Tetris/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/digital-logic-and-computer-organization/Nand2Tetris/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/digital-logic-and-computer-organization/Nand2Tetris/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/digital-logic-and-computer-organization/digital-logic/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/digital-logic-and-computer-organization/digital-logic/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/digital-logic-and-computer-organization/digital-logic/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%98%AF%E6%80%8E%E6%A0%B7%E8%B7%91%E8%B5%B7%E6%9D%A5%E7%9A%84/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/digital-logic-and-computer-organization/how-computers-work/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%98%AF%E6%80%8E%E6%A0%B7%E8%B7%91%E8%B5%B7%E6%9D%A5%E7%9A%84/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%98%AF%E6%80%8E%E6%A0%B7%E8%B7%91%E8%B5%B7%E6%9D%A5%E7%9A%84/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/digital-logic-and-computer-organization/how-computers-work/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/digital-logic-and-computer-organization/how-computers-work/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/MIT%2018.06%20Linear%20Algebra/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/distributed-systems-and-cloud-computing/distributed-systems-and-cloud-computing/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/MIT%2018.06%20Linear%20Algebra/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/MIT%2018.06%20Linear%20Algebra/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/distributed-systems-and-cloud-computing/distributed-systems-and-cloud-computing/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/distributed-systems-and-cloud-computing/distributed-systems-and-cloud-computing/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/Stanford%20CS103/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/internships-and-job-search-preparation/internships-and-job-search-preparation/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/Stanford%20CS103/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/Stanford%20CS103/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/internships-and-job-search-preparation/internships-and-job-search-preparation/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/internships-and-job-search-preparation/internships-and-job-search-preparation/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E5%BE%AE%E7%A7%AF%E5%88%86/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/lifelong-learning-and-career-growth/lifelong-learning-and-career-growth/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E5%BE%AE%E7%A7%AF%E5%88%86/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/lifelong-learning-and-career-growth/lifelong-learning-and-career-growth/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/lifelong-learning-and-career-growth/lifelong-learning-and-career-growth/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/llm-application-development/Generative-AI-for-Beginners/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/llm-application-development/Generative-AI-for-Beginners/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/llm-application-development/Generative-AI-for-Beginners/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/llm-application-development/llm-application-development/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/llm-application-development/llm-application-development/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/llm-application-development/llm-application-development/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/CMU15-445-Database-Systems/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/mathematics/MIT-18.06-Linear-Algebra/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/CMU15-445-Database-Systems/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/CMU15-445-Database-Systems/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/mathematics/MIT-18.06-Linear-Algebra/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/mathematics/MIT-18.06-Linear-Algebra/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/mathematics/Stanford-CS103/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/mathematics/Stanford-CS103/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/mathematics/Stanford-CS103/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%A4%A7%E6%95%B0%E6%8D%AE/%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%A4%A7%E6%95%B0%E6%8D%AE/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/mathematics/calculus/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%A4%A7%E6%95%B0%E6%8D%AE/%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%A4%A7%E6%95%B0%E6%8D%AE/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%A4%A7%E6%95%B0%E6%8D%AE/%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%A4%A7%E6%95%B0%E6%8D%AE/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/mathematics/calculus/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/mathematics/calculus/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/CS61B-Data-Structures/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/mathematics/discrete-mathematics/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/CS61B-Data-Structures/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/CS61B-Data-Structures/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/mathematics/discrete-mathematics/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/mathematics/discrete-mathematics/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/hello-algo/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/mathematics/probability-and-statistics/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/hello-algo/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/hello-algo/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/mathematics/probability-and-statistics/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/mathematics/probability-and-statistics/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/oi-wiki/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/natural-language-processing/natural-language-processing/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/oi-wiki/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/oi-wiki/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/natural-language-processing/natural-language-processing/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/natural-language-processing/natural-language-processing/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E7%A8%8B/%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E7%A8%8B/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/operating-systems/MIT6.1810-Operating-System-Engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E7%A8%8B/%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E7%A8%8B/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E7%A8%8B/%E6%99%BA%E8%83%BD%E4%BD%93%E5%B7%A5%E7%A8%8B/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/operating-systems/MIT6.1810-Operating-System-Engineering/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/operating-systems/MIT6.1810-Operating-System-Engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8E%E8%87%AA%E4%B8%BB%E7%B3%BB%E7%BB%9F/%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8E%E8%87%AA%E4%B8%BB%E7%B3%BB%E7%BB%9F/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/operating-systems/operating-systems/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8E%E8%87%AA%E4%B8%BB%E7%B3%BB%E7%BB%9F/%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8E%E8%87%AA%E4%B8%BB%E7%B3%BB%E7%BB%9F/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8E%E8%87%AA%E4%B8%BB%E7%B3%BB%E7%BB%9F/%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8E%E8%87%AA%E4%B8%BB%E7%B3%BB%E7%BB%9F/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/operating-systems/operating-systems/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/operating-systems/operating-systems/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E6%A3%80%E7%B4%A2%E5%A2%9E%E5%BC%BA%E7%94%9F%E6%88%90%E4%B8%8E%E7%9F%A5%E8%AF%86%E5%B7%A5%E7%A8%8B/RAG%E4%B8%8E%E7%9F%A5%E8%AF%86%E5%B7%A5%E7%A8%8B/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/programming-basics/C/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E6%A3%80%E7%B4%A2%E5%A2%9E%E5%BC%BA%E7%94%9F%E6%88%90%E4%B8%8E%E7%9F%A5%E8%AF%86%E5%B7%A5%E7%A8%8B/RAG%E4%B8%8E%E7%9F%A5%E8%AF%86%E5%B7%A5%E7%A8%8B/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E6%A3%80%E7%B4%A2%E5%A2%9E%E5%BC%BA%E7%94%9F%E6%88%90%E4%B8%8E%E7%9F%A5%E8%AF%86%E5%B7%A5%E7%A8%8B/RAG%E4%B8%8E%E7%9F%A5%E8%AF%86%E5%B7%A5%E7%A8%8B/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/programming-basics/C/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/programming-basics/C/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E7%A7%91%E7%A0%94%E4%B8%8E%E5%AD%A6%E6%9C%AF%E5%8F%91%E5%B1%95/%E7%A7%91%E7%A0%94%E4%B8%8E%E5%AD%A6%E6%9C%AF%E5%8F%91%E5%B1%95/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/project-experience-and-portfolio/project-experience-and-portfolio/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E7%A7%91%E7%A0%94%E4%B8%8E%E5%AD%A6%E6%9C%AF%E5%8F%91%E5%B1%95/%E7%A7%91%E7%A0%94%E4%B8%8E%E5%AD%A6%E6%9C%AF%E5%8F%91%E5%B1%95/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E7%A7%91%E7%A0%94%E4%B8%8E%E5%AD%A6%E6%9C%AF%E5%8F%91%E5%B1%95/%E7%A7%91%E7%A0%94%E4%B8%8E%E5%AD%A6%E6%9C%AF%E5%8F%91%E5%B1%95/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/project-experience-and-portfolio/project-experience-and-portfolio/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/project-experience-and-portfolio/project-experience-and-portfolio/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80/C/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/prompt-engineering/Context-Engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80/C/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80/C/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/prompt-engineering/Context-Engineering/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/prompt-engineering/Context-Engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/PKU-Minic-Compiler-Practice/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/prompt-engineering/Prompt-Engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/PKU-Minic-Compiler-Practice/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/PKU-Minic-Compiler-Practice/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/prompt-engineering/Prompt-Engineering/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/prompt-engineering/Prompt-Engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/%E4%B8%8A%E7%AF%87-%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E8%AF%AD%E8%A8%80%E7%9A%84%E8%AE%BE%E8%AE%A1/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/rag-and-knowledge-engineering/rag-and-knowledge-engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/%E4%B8%8A%E7%AF%87-%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E8%AF%AD%E8%A8%80%E7%9A%84%E8%AE%BE%E8%AE%A1/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/%E4%B8%8A%E7%AF%87-%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E8%AF%AD%E8%A8%80%E7%9A%84%E8%AE%BE%E8%AE%A1/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/rag-and-knowledge-engineering/rag-and-knowledge-engineering/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/rag-and-knowledge-engineering/rag-and-knowledge-engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/%E4%B8%8B%E7%AF%87-%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/research-and-academic-development/research-and-academic-development/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/%E4%B8%8B%E7%AF%87-%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B8%8E%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80/%E4%B8%8B%E7%AF%87-%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/research-and-academic-development/research-and-academic-development/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/research-and-academic-development/research-and-academic-development/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E8%81%8C%E4%B8%9A%E6%96%B9%E5%90%91%E8%AE%A4%E7%9F%A5/%E8%81%8C%E4%B8%9A%E6%96%B9%E5%90%91%E8%AE%A4%E7%9F%A5/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/robotics-and-autonomous-systems/robotics-and-autonomous-systems/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%81%8C%E4%B8%9A%E6%96%B9%E5%90%91%E8%AE%A4%E7%9F%A5/%E8%81%8C%E4%B8%9A%E6%96%B9%E5%90%91%E8%AE%A4%E7%9F%A5/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%81%8C%E4%B8%9A%E6%96%B9%E5%90%91%E8%AE%A4%E7%9F%A5/%E8%81%8C%E4%B8%9A%E6%96%B9%E5%90%91%E8%AE%A4%E7%9F%A5/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/robotics-and-autonomous-systems/robotics-and-autonomous-systems/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/robotics-and-autonomous-systems/robotics-and-autonomous-systems/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E8%87%AA%E6%88%91%E9%9D%A9%E6%96%B0/%E8%87%AA%E6%88%91%E9%9D%A9%E6%96%B0/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/self-improvement/self-improvement/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%87%AA%E6%88%91%E9%9D%A9%E6%96%B0/%E8%87%AA%E6%88%91%E9%9D%A9%E6%96%B0/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%87%AA%E6%88%91%E9%9D%A9%E6%96%B0/%E8%87%AA%E6%88%91%E9%9D%A9%E6%96%B0/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/self-improvement/self-improvement/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/self-improvement/self-improvement/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86/%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/software-engineering/Berkeley-CS169/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86/%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86/%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/software-engineering/Berkeley-CS169/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/software-engineering/Berkeley-CS169/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E4%B8%8E%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E4%B8%8E%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/software-engineering/MIT6.031-Software-Construction/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E4%B8%8E%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E4%B8%8E%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E4%B8%8E%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E4%B8%8E%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/software-engineering/MIT6.031-Software-Construction/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/software-engineering/MIT6.031-Software-Construction/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/software-engineering/modern-software-engineering/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/software-engineering/modern-software-engineering/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/software-engineering/modern-software-engineering/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/Stanford-CS144/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/software-engineering-and-application-development/software-engineering-and-application-development/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/Stanford-CS144/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/Stanford-CS144/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/software-engineering-and-application-development/software-engineering-and-application-development/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/software-engineering-and-application-development/software-engineering-and-application-development/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/technical-communication-and-teamwork/technical-communication-and-teamwork/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/technical-communication-and-teamwork/technical-communication-and-teamwork/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/technical-communication-and-teamwork/technical-communication-and-teamwork/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E4%B8%8E%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E4%B8%8E%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/Docker/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E4%B8%8E%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E4%B8%8E%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E4%B8%8E%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E4%B8%8E%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/Docker/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/Docker/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/Markdown/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/Markdown/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/Markdown/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/Shell/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/Shell/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/Shell/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA%E4%B8%8E%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/VimOrEmacs/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA%E4%B8%8E%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%AE%A1%E7%AE%97%E7%90%86%E8%AE%BA%E4%B8%8E%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/VimOrEmacs/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/VimOrEmacs/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Berkeley-CS169/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/development-environments-and-editors/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Berkeley-CS169/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Berkeley-CS169/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/development-environments-and-editors/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/development-environments-and-editors/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/MIT6.031-Software%20Construction/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/git/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/MIT6.031-Software%20Construction/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/MIT6.031-Software%20Construction/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/git/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/git/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/%E7%8E%B0%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/latex/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/%E7%8E%B0%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/%E7%8E%B0%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/latex/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/latex/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/learning-to-ask/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/learning-to-ask/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/learning-to-ask/"/>
     </url>
     <url>
-        <loc>https://george-102.github.io/AICS_Learning_Guide/en/%E9%A1%B9%E7%9B%AE%E7%BB%8F%E9%AA%8C%E4%B8%8E%E4%BD%9C%E5%93%81%E9%9B%86/%E9%A1%B9%E7%9B%AE%E7%BB%8F%E9%AA%8C%E4%B8%8E%E4%BD%9C%E5%93%81%E9%9B%86/</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/magic/</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/%E9%A1%B9%E7%9B%AE%E7%BB%8F%E9%AA%8C%E4%B8%8E%E4%BD%9C%E5%93%81%E9%9B%86/%E9%A1%B9%E7%9B%AE%E7%BB%8F%E9%AA%8C%E4%B8%8E%E4%BD%9C%E5%93%81%E9%9B%86/"/>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/%E9%A1%B9%E7%9B%AE%E7%BB%8F%E9%AA%8C%E4%B8%8E%E4%BD%9C%E5%93%81%E9%9B%86/%E9%A1%B9%E7%9B%AE%E7%BB%8F%E9%AA%8C%E4%B8%8E%E4%BD%9C%E5%93%81%E9%9B%86/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/magic/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/magic/"/>
+    </url>
+    <url>
+        <loc>https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/programming-language-toolchains/</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://george-102.github.io/AICS_Learning_Guide/en/tools-and-skills/programming-language-toolchains/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://george-102.github.io/AICS_Learning_Guide/tools-and-skills/programming-language-toolchains/"/>
     </url>
 </urlset>

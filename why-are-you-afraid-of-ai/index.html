@@ -1,0 +1,432 @@
+<!doctype html><html lang=zh class=no-js> <head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=description content="a guide for learning AICS"><meta name=author content="Christopher Chang"><link href=https://george-102.github.io/AICS_Learning_Guide/why-are-you-afraid-of-ai/ rel=canonical><link href=../ai-cs-learning-plan/ rel=prev><link href=../tools-and-skills/learning-to-ask/ rel=next><link rel=alternate href=./ hreflang=zh><link rel=alternate href=../en/why-are-you-afraid-of-ai/ hreflang=en><link rel=icon href=../images/favicon.svg><meta name=generator content="mkdocs-1.6.1, mkdocs-material-9.8.2"><title>为什么你害怕AI? - AICS Learning Guide</title><link rel=stylesheet href=../assets/stylesheets/main.57a0d79d.min.css><link rel=stylesheet href=../assets/stylesheets/palette.fb2fffe2.min.css><link rel=preconnect href=https://fonts.gstatic.com crossorigin><link rel=stylesheet href="https://fonts.googleapis.com/css?family=Noto+Sans+SC:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback"><style>:root{--md-text-font:"Noto Sans SC";--md-code-font:"JetBrains Mono"}</style><link rel=stylesheet href=../stylesheets/extra.css><script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script><script>
+    (function () {
+      var STORAGE_KEY = '__lang_choice';
+      var DEFAULT_LOCALE = 'zh';
+      var DEFAULT_PREFIX = '';
+      var OTHER_LOCALES = { en: 'en' };
+
+      var siteRoot;
+      try {
+        siteRoot = new URL("https://george-102.github.io/AICS_Learning_Guide/", window.location.origin).pathname;
+      } catch (e) {
+        siteRoot = '/';
+      }
+      if (siteRoot.charAt(siteRoot.length - 1) !== '/') siteRoot += '/';
+
+      var fullPath = window.location.pathname;
+      var relative = fullPath.indexOf(siteRoot) === 0
+        ? fullPath.slice(siteRoot.length)
+        : fullPath.replace(/^\/+/, '');
+
+      if (relative === '' || /\/$/.test(relative)) {
+        relative += 'index.html';
+      }
+
+      var current = DEFAULT_LOCALE;
+      var prefixMatched = DEFAULT_PREFIX;
+      Object.keys(OTHER_LOCALES).forEach(function (loc) {
+        if (current !== DEFAULT_LOCALE) return;
+        if (new RegExp('^' + loc + '/').test(relative)) {
+          current = loc;
+          prefixMatched = OTHER_LOCALES[loc];
+        }
+      });
+
+      var stored = null;
+      try {
+        stored = window.localStorage.getItem(STORAGE_KEY);
+      } catch (e) {
+        stored = null;
+      }
+      if (stored) return;
+
+      var pathWithoutPrefix = relative;
+      if (prefixMatched && relative.indexOf(prefixMatched + '/') === 0) {
+        pathWithoutPrefix = relative.slice(prefixMatched.length + 1);
+      }
+
+      if (pathWithoutPrefix !== 'index.html') return;
+
+      var langs = navigator.languages && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || navigator.userLanguage || ''];
+
+      var preferred = null;
+      for (var j = 0; j < langs.length; j++) {
+        var tag = String(langs[j] || '').toLowerCase();
+        if (!tag) continue;
+        if (tag.indexOf('zh') === 0) {
+          preferred = 'zh';
+          break;
+        }
+        if (tag.indexOf('en') === 0) {
+          preferred = 'en';
+          break;
+        }
+      }
+
+      if (!preferred || preferred === current) return;
+
+      var rest = pathWithoutPrefix;
+      var prefix = preferred === DEFAULT_LOCALE ? '' : OTHER_LOCALES[preferred] + '/';
+      var target = siteRoot + prefix + rest;
+
+      try {
+        window.localStorage.setItem(STORAGE_KEY, preferred);
+      } catch (e) {}
+
+      target += window.location.search + window.location.hash;
+      window.location.replace(target);
+    })();
+  </script><script>
+    (function () {
+      var STORAGE_KEY = '__lang_choice';
+      var apply = function () {
+        var boxes = document.querySelectorAll('.md-select__inner a.md-select__link, .md-select__inner a');
+        Array.prototype.forEach.call(boxes, function (a) {
+          a.addEventListener('click', function () {
+            var href = a.getAttribute('href') || '';
+            var choice = 'zh';
+            if (/(^|\/)en(\/|$)/.test(href)) choice = 'en';
+            try {
+              window.localStorage.setItem(STORAGE_KEY, choice);
+            } catch (e) {}
+          });
+        });
+      };
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', apply);
+      } else {
+        apply();
+      }
+    })();
+  </script><script>
+    (function () {
+      var canvas = document.createElement('canvas');
+      canvas.id = 'aics-night-sky';
+
+      var ctx = canvas.getContext('2d');
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var stars = [];
+      var meteors = [];
+      var dust = [];
+      var width, height;
+      var rafId = null;
+      var resizeTimer = null;
+      var nextMeteorAt = 0;
+
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+      var rand = function (min, max) {
+        return min + Math.random() * (max - min);
+      };
+
+      var resize = function () {
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = Math.max(1, Math.floor(width * dpr));
+        canvas.height = Math.max(1, Math.floor(height * dpr));
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        var count = Math.min(150, Math.floor((width * height) / 16000));
+        stars = [];
+        for (var i = 0; i < count; i++) {
+          stars.push({
+            x: rand(0, width),
+            y: rand(0, height),
+            r: rand(0.7, 2.4),
+            baseAlpha: rand(0.12, 0.62),
+            phase: rand(0, Math.PI * 2),
+            speed: rand(0.6, 2.2),
+            sway: rand(0.15, 0.5) * rand(0.6, 1.4),
+            hue: rand(210, 280)
+          });
+        }
+
+        var dustCount = Math.min(160, Math.floor((width * height) / 12000));
+        dust = [];
+        for (var j = 0; j < dustCount; j++) {
+          dust.push({
+            x: rand(0, width),
+            y: rand(0, height),
+            r: rand(0.8, 2.6),
+            alpha: rand(0.26, 0.5),
+            vy: rand(-14, -4),
+            vx: rand(-6, 6),
+            drift: rand(8, 26),
+            phase: rand(0, Math.PI * 2),
+            driftSpeed: rand(0.3, 0.9),
+            breathe: rand(0, Math.PI * 2),
+            breatheSpeed: rand(0.00012, 0.00035),
+            hue: rand(250, 285)
+          });
+        }
+      };
+
+      var spawnMeteor = function (now) {
+        var fromTop = Math.random() < 0.85;
+        var startX = fromTop ? rand(0, width * 1.1) : width * 1.15;
+        var startY = fromTop ? rand(-height * 0.15, height * 0.4) : rand(0, height * 0.35);
+        var dx = rand(-0.35, -0.15);
+        var dy = rand(0.35, 0.6);
+        var speed = rand(260, 460);
+        var t = Math.sqrt(dx * dx + dy * dy);
+
+        meteors.push({
+          x: startX,
+          y: startY,
+          vx: (dx / t) * speed,
+          vy: (dy / t) * speed,
+          len: rand(150, 340),
+          life: 1,
+          fade: rand(0.6, 1),
+          width: rand(2, 4)
+        });
+
+        nextMeteorAt = now + rand(2000, 4000);
+
+        if (Math.random() < 0.28) {
+          nextMeteorAt = now + rand(120, 700);
+        }
+      };
+
+      var drawStars = function (now) {
+        for (var i = 0; i < stars.length; i++) {
+          var s = stars[i];
+          var twinkle = (Math.sin(now * 0.001 * s.speed + s.phase) + 1) * 0.5;
+          var alpha = 0.25 + (s.baseAlpha - 0.25) * twinkle;
+          var x = s.x + Math.sin(now * 0.0004 * s.speed + s.phase) * s.sway * 6;
+
+          ctx.beginPath();
+          ctx.fillStyle = 'hsla(' + s.hue + ', 100%, 90%, ' + alpha + ')';
+          ctx.arc(x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fill();
+
+          if (twinkle > 0.88 && s.r > 1.9) {
+            ctx.beginPath();
+            ctx.fillStyle = 'hsla(' + s.hue + ', 100%, 94%, ' + (alpha * 0.28) + ')';
+            ctx.arc(x, s.y, s.r * 4.5, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+      };
+
+      var drawMeteors = function (dt) {
+        for (var i = meteors.length - 1; i >= 0; i--) {
+          var m = meteors[i];
+          m.x += m.vx * dt;
+          m.y += m.vy * dt;
+          m.life -= dt * m.fade;
+
+          if (m.y > height + m.len || m.x < -m.len || m.life <= 0) {
+            meteors.splice(i, 1);
+            continue;
+          }
+
+          var t2 = Math.sqrt(m.vx * m.vx + m.vy * m.vy) || 1;
+          var tailX = m.x - (m.vx / t2) * m.len;
+          var tailY = m.y - (m.vy / t2) * m.len;
+
+          var grad = ctx.createLinearGradient(m.x, m.y, tailX, tailY);
+          grad.addColorStop(0, 'hsla(195, 100%, 92%, ' + 0.9 * m.life + ')');
+          grad.addColorStop(0.25, 'hsla(215, 100%, 80%, ' + 0.55 * m.life + ')');
+          grad.addColorStop(1, 'hsla(260, 100%, 80%, 0)');
+
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = m.width;
+          ctx.lineCap = 'round';
+          ctx.beginPath();
+          ctx.moveTo(m.x, m.y);
+          ctx.lineTo(tailX, tailY);
+          ctx.stroke();
+
+          ctx.beginPath();
+          ctx.fillStyle = 'hsla(195, 100%, 96%, ' + 0.95 * m.life + ')';
+          ctx.arc(m.x, m.y, m.width * 1.2 + 1.2, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.beginPath();
+          ctx.fillStyle = 'hsla(210, 100%, 90%, ' + 0.18 * m.life + ')';
+          ctx.arc(m.x, m.y, m.width * 6, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      };
+
+      var drawDust = function (now, dt) {
+        for (var i = 0; i < dust.length; i++) {
+          var d = dust[i];
+
+          d.y += d.vy * dt;
+          d.x += d.vx * dt;
+
+          if (d.y < -4) {
+            d.y = height + 4;
+            d.x = rand(0, width);
+          }
+          if (d.x < -4) {
+            d.x = width + 4;
+          } else if (d.x > width + 4) {
+            d.x = -4;
+          }
+
+          var sway = Math.sin(now * 0.0003 * d.driftSpeed + d.phase) * d.drift;
+          var breathe = (Math.sin(now * d.breatheSpeed + d.breathe) + 1) * 0.5;
+          var alpha = d.alpha * (0.8 + 0.2 * breathe);
+
+          ctx.beginPath();
+          ctx.fillStyle = 'hsla(' + d.hue + ', 45%, 38%, ' + alpha + ')';
+          ctx.arc(d.x + sway, d.y, d.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      };
+
+      var lastTime = 0;
+      var frame = function (now) {
+        var dt = lastTime ? Math.min((now - lastTime) / 1000, 0.05) : 0;
+        lastTime = now;
+
+        ctx.clearRect(0, 0, width, height);
+
+        if (isDark()) {
+          if (now > nextMeteorAt) spawnMeteor(now);
+          drawStars(now);
+          drawMeteors(dt);
+        } else {
+          drawDust(now, dt);
+        }
+
+        rafId = window.requestAnimationFrame(frame);
+      };
+
+      var start = function () {
+        if (rafId !== null || reduceMotion.matches) return;
+        lastTime = 0;
+        nextMeteorAt = performance.now() + rand(1200, 4000);
+        rafId = window.requestAnimationFrame(frame);
+      };
+
+      var stop = function () {
+        if (rafId !== null) {
+          window.cancelAnimationFrame(rafId);
+          rafId = null;
+        }
+      };
+
+      var isDark = function () {
+        return document.body.getAttribute('data-md-color-scheme') === 'slate';
+      };
+
+      var sync = function () {
+        stop();
+        ctx.clearRect(0, 0, width, height);
+        start();
+      };
+
+      var init = function () {
+        document.body.appendChild(canvas);
+        resize();
+        sync();
+
+        window.addEventListener('resize', function () {
+          window.clearTimeout(resizeTimer);
+          resizeTimer = window.setTimeout(function () {
+            resize();
+            sync();
+          }, 150);
+        });
+
+        document.addEventListener('visibilitychange', function () {
+          if (document.hidden) {
+            stop();
+          } else {
+            sync();
+          }
+        });
+
+        if (reduceMotion.addEventListener) {
+          reduceMotion.addEventListener('change', sync);
+        } else if (reduceMotion.addListener) {
+          reduceMotion.addListener(sync);
+        }
+
+        new MutationObserver(function () {
+          sync();
+        }).observe(document.body, {
+          attributes: true,
+          attributeFilter: ['data-md-color-scheme']
+        });
+
+        window.__aicsSyncNightSky = sync;
+      };
+
+      if (document.body) {
+        init();
+      } else {
+        document.addEventListener('DOMContentLoaded', init);
+      }
+    })();
+  </script></head> <body dir=ltr data-md-color-scheme=default data-md-color-primary=deep-purple data-md-color-accent=indigo> <input class=md-toggle data-md-toggle=drawer type=checkbox id=__drawer autocomplete=off> <input class=md-toggle data-md-toggle=search type=checkbox id=__search autocomplete=off> <label class=md-overlay for=__drawer></label> <div data-md-component=skip> <a href=#你为什么害怕ai class=md-skip> 跳转至 </a> </div> <div data-md-component=announce> </div> <header class="md-header md-header--shadow" data-md-component=header> <nav class="md-header__inner md-grid" aria-label=页眉> <a href=.. title="AICS Learning Guide" class="md-header__button md-logo" aria-label="AICS Learning Guide" data-md-component=logo> <img src=../images/favicon.svg alt=logo> </a> <label class="md-header__button md-icon" for=__drawer> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg> </label> <div class=md-header__title data-md-component=header-title> <div class=md-header__ellipsis> <div class=md-header__topic> <span class=md-ellipsis> AICS Learning Guide </span> </div> <div class=md-header__topic data-md-component=header-topic> <span class=md-ellipsis> 为什么你害怕AI? </span> </div> </div> </div> <form class=md-header__option data-md-component=palette> <input class=md-option data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme=default data-md-color-primary=deep-purple data-md-color-accent=indigo aria-label="Switch to dark mode" type=radio name=__palette id=__palette_0> <label class="md-header__button md-icon" title="Switch to dark mode" for=__palette_1 hidden> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg> </label> <input class=md-option data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme=slate data-md-color-primary=deep-purple data-md-color-accent=pink aria-label="Switch to light mode" type=radio name=__palette id=__palette_1> <label class="md-header__button md-icon" title="Switch to light mode" for=__palette_0 hidden> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg> </label> </form> <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script> <div class=md-header__option> <div class=md-select> <button class="md-header__button md-icon" aria-label=选择当前语言> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg> </button> <div class=md-select__inner> <ul class=md-select__list> <li class=md-select__item> <a href=./ hreflang=zh class=md-select__link> 简体中文 </a> </li> <li class=md-select__item> <a href=../en/why-are-you-afraid-of-ai/ hreflang=en class=md-select__link> English </a> </li> </ul> </div> </div> </div> <label class="md-header__button md-icon" for=__search> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg> </label> <div class=md-search data-md-component=search role=dialog> <label class=md-search__overlay for=__search></label> <div class=md-search__inner role=search> <form class=md-search__form name=search> <input type=text class=md-search__input name=query aria-label=搜索 placeholder=搜索 autocapitalize=off autocorrect=off autocomplete=off spellcheck=false data-md-component=search-query required> <label class="md-search__icon md-icon" for=__search> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 24 24"><path d="M2 12A10 10 0 0 1 12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12m16-1h-8l3.5-3.5-1.42-1.42L6.16 12l5.92 5.92 1.42-1.42L10 13h8z"/></svg> </label> <nav class=md-search__options aria-label=查找> <a href=javascript:void(0) class="md-search__icon md-icon" title=分享 aria-label=分享 data-clipboard data-clipboard-text data-md-component=search-share tabindex=-1> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg> </a> <button type=reset class="md-search__icon md-icon" title=清空当前内容 aria-label=清空当前内容 tabindex=-1> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg> </button> </nav> <div class=md-search__suggest data-md-component=search-suggest></div> </form> <div class=md-search__output> <div class=md-search__scrollwrap tabindex=0 data-md-scrollfix> <div class=md-search-result data-md-component=search-result> <div class=md-search-result__meta> 正在初始化搜索引擎 </div> <ol class=md-search-result__list role=presentation></ol> </div> </div> </div> </div> </div> <div class=md-header__source> <a href=https://github.com/George-102/AICS_Learning_Guide title=前往仓库 class=md-source data-md-component=source> <div class="md-source__icon md-icon"> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 512 512"><!-- Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg> </div> <div class=md-source__repository> AICS_Learning_Guide </div> </a> </div> </nav> </header> <div class=md-container data-md-component=container> <main class=md-main data-md-component=main> <div class="md-main__inner md-grid"> <div class="md-sidebar md-sidebar--primary" data-md-component=sidebar data-md-type=navigation> <div class=md-sidebar__scrollwrap> <div class=md-sidebar__inner> <nav class="md-nav md-nav--primary" aria-label=导航栏 data-md-level=0> <label class=md-nav__title for=__drawer> <a href=.. title="AICS Learning Guide" class="md-nav__button md-logo" aria-label="AICS Learning Guide" data-md-component=logo> <img src=../images/favicon.svg alt=logo> </a> AICS Learning Guide </label> <div class=md-nav__source> <a href=https://github.com/George-102/AICS_Learning_Guide title=前往仓库 class=md-source data-md-component=source> <div class="md-source__icon md-icon"> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 512 512"><!-- Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg> </div> <div class=md-source__repository> AICS_Learning_Guide </div> </a> </div> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=.. class=md-nav__link> <span class=md-ellipsis> 前言 </span> </a> </li> <li class=md-nav__item> <a href=../user-guide/ class=md-nav__link> <span class=md-ellipsis> 如何使用这本指南 </span> </a> </li> <li class=md-nav__item> <a href=../ai-cs-learning-plan/ class=md-nav__link> <span class=md-ellipsis> 一份仅供参考的学习规划 </span> </a> </li> <li class="md-nav__item md-nav__item--active"> <input class="md-nav__toggle md-toggle" type=checkbox id=__toc> <label class="md-nav__link md-nav__link--active" for=__toc> <span class=md-ellipsis> 为什么你害怕AI? </span> <span class="md-nav__icon md-icon"></span> </label> <a href=./ class="md-nav__link md-nav__link--active"> <span class=md-ellipsis> 为什么你害怕AI? </span> </a> <nav class="md-nav md-nav--secondary" aria-label=目录> <label class=md-nav__title for=__toc> <span class="md-nav__icon md-icon"></span> 目录 </label> <ul class=md-nav__list data-md-component=toc data-md-scrollfix> <li class=md-nav__item> <a href=#背景 class=md-nav__link> <span class=md-ellipsis> 背景 </span> </a> </li> <li class=md-nav__item> <a href=#分析 class=md-nav__link> <span class=md-ellipsis> 分析 </span> </a> </li> <li class=md-nav__item> <a href=#行动 class=md-nav__link> <span class=md-ellipsis> 行动 </span> </a> <nav class=md-nav aria-label=行动> <ul class=md-nav__list> <li class=md-nav__item> <a href=#把判断力当成第一技能而非写代码 class=md-nav__link> <span class=md-ellipsis> 把“判断力”当成第一技能，而非写代码 </span> </a> </li> <li class=md-nav__item> <a href=#尽早选一个纵深领域让-ai-的通用能力为你所用 class=md-nav__link> <span class=md-ellipsis> 尽早选一个纵深领域，让 AI 的通用能力为你所用 </span> </a> </li> <li class=md-nav__item> <a href=#把-ai-当作一个需要被你管理的初级下属而不是一个替你写作业的工具 class=md-nav__link> <span class=md-ellipsis> 把 AI 当作一个需要被你“管理”的初级下属，而不是一个替你写作业的工具 </span> </a> </li> <li class=md-nav__item> <a href=#用真实的项目构建作品而不是用能跑一次的-demo class=md-nav__link> <span class=md-ellipsis> 用真实的项目构建作品，而不是用能跑一次的 demo </span> </a> </li> <li class=md-nav__item> <a href=#尽早接触安全和对齐 class=md-nav__link> <span class=md-ellipsis> 尽早接触“安全”和“对齐” </span> </a> </li> <li class=md-nav__item> <a href=#最后对基本功保持一种有策略的认真 class=md-nav__link> <span class=md-ellipsis> 最后，对“基本功”保持一种有策略的认真 </span> </a> </li> </ul> </nav> </li> <li class=md-nav__item> <a href=#总结 class=md-nav__link> <span class=md-ellipsis> 总结 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_5> <label class=md-nav__link for=__nav_5 id=__nav_5_label tabindex=0> <span class=md-ellipsis> 工具和技能 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_5_label aria-expanded=false> <label class=md-nav__title for=__nav_5> <span class="md-nav__icon md-icon"></span> 工具和技能 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../tools-and-skills/learning-to-ask/ class=md-nav__link> <span class=md-ellipsis> 学会提问 </span> </a> </li> <li class=md-nav__item> <a href=../tools-and-skills/magic/ class=md-nav__link> <span class=md-ellipsis> 魔法 </span> </a> </li> <li class=md-nav__item> <a href=../tools-and-skills/Shell/ class=md-nav__link> <span class=md-ellipsis> Shell </span> </a> </li> <li class=md-nav__item> <a href=../tools-and-skills/development-environments-and-editors/ class=md-nav__link> <span class=md-ellipsis> 开发环境与编辑器 </span> </a> </li> <li class=md-nav__item> <a href=../tools-and-skills/programming-language-toolchains/ class=md-nav__link> <span class=md-ellipsis> 编程语言的开发工具链 </span> </a> </li> <li class=md-nav__item> <a href=../tools-and-skills/git/ class=md-nav__link> <span class=md-ellipsis> Git </span> </a> </li> <li class=md-nav__item> <a href=../tools-and-skills/Markdown/ class=md-nav__link> <span class=md-ellipsis> Markdown </span> </a> </li> <li class=md-nav__item> <a href=../tools-and-skills/Docker/ class=md-nav__link> <span class=md-ellipsis> Docker </span> </a> </li> <li class=md-nav__item> <a href=../tools-and-skills/VimOrEmacs/ class=md-nav__link> <span class=md-ellipsis> Vim/Emacs </span> </a> </li> <li class=md-nav__item> <a href=../tools-and-skills/latex/ class=md-nav__link> <span class=md-ellipsis> Latex </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_6> <label class=md-nav__link for=__nav_6 id=__nav_6_label tabindex=0> <span class=md-ellipsis> 数学基础 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_6_label aria-expanded=false> <label class=md-nav__title for=__nav_6> <span class="md-nav__icon md-icon"></span> 数学基础 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../mathematics/calculus/ class=md-nav__link> <span class=md-ellipsis> 微积分 </span> </a> </li> <li class=md-nav__item> <a href=../mathematics/MIT-18.06-Linear-Algebra/ class=md-nav__link> <span class=md-ellipsis> MIT 18.06 Linear Algebra </span> </a> </li> <li class=md-nav__item> <a href=../mathematics/discrete-mathematics/ class=md-nav__link> <span class=md-ellipsis> 离散数学 </span> </a> </li> <li class=md-nav__item> <a href=../mathematics/Stanford-CS103/ class=md-nav__link> <span class=md-ellipsis> Stanford CS103 </span> </a> </li> <li class=md-nav__item> <a href=../mathematics/probability-and-statistics/ class=md-nav__link> <span class=md-ellipsis> 概率论与数理统计 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_7> <label class=md-nav__link for=__nav_7 id=__nav_7_label tabindex=0> <span class=md-ellipsis> 程序设计基础 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_7_label aria-expanded=false> <label class=md-nav__title for=__nav_7> <span class="md-nav__icon md-icon"></span> 程序设计基础 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../programming-basics/C/ class=md-nav__link> <span class=md-ellipsis> C </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_8> <label class=md-nav__link for=__nav_8 id=__nav_8_label tabindex=0> <span class=md-ellipsis> 数据结构和算法 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_8_label aria-expanded=false> <label class=md-nav__title for=__nav_8> <span class="md-nav__icon md-icon"></span> 数据结构和算法 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../data-structures-and-algorithms/hello-algo/ class=md-nav__link> <span class=md-ellipsis> Hello 算法 </span> </a> </li> <li class=md-nav__item> <a href=../data-structures-and-algorithms/oi-wiki/ class=md-nav__link> <span class=md-ellipsis> OI Wiki </span> </a> </li> <li class=md-nav__item> <a href=../data-structures-and-algorithms/CS61B-Data-Structures/ class=md-nav__link> <span class=md-ellipsis> CS61B Data Structures </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_9> <label class=md-nav__link for=__nav_9 id=__nav_9_label tabindex=0> <span class=md-ellipsis> 数字逻辑与计算机组成 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_9_label aria-expanded=false> <label class=md-nav__title for=__nav_9> <span class="md-nav__icon md-icon"></span> 数字逻辑与计算机组成 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../digital-logic-and-computer-organization/digital-logic/ class=md-nav__link> <span class=md-ellipsis> 数字逻辑 </span> </a> </li> <li class=md-nav__item> <a href=../digital-logic-and-computer-organization/Nand2Tetris/ class=md-nav__link> <span class=md-ellipsis> Nand2Tetris </span> </a> </li> <li class=md-nav__item> <a href=../digital-logic-and-computer-organization/how-computers-work/ class=md-nav__link> <span class=md-ellipsis> 计算机是怎样跑起来的（阅读路线） </span> </a> </li> <li class=md-nav__item> <a href=../digital-logic-and-computer-organization/CS61C-Computer-Organization/ class=md-nav__link> <span class=md-ellipsis> CS61C Computer Organization </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_10> <label class=md-nav__link for=__nav_10 id=__nav_10_label tabindex=0> <span class=md-ellipsis> 操作系统 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_10_label aria-expanded=false> <label class=md-nav__title for=__nav_10> <span class="md-nav__icon md-icon"></span> 操作系统 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../operating-systems/operating-systems/ class=md-nav__link> <span class=md-ellipsis> 操作系统 </span> </a> </li> <li class=md-nav__item> <a href=../operating-systems/MIT6.1810-Operating-System-Engineering/ class=md-nav__link> <span class=md-ellipsis> MIT 6.1810 Operating System Engineering </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_11> <label class=md-nav__link for=__nav_11 id=__nav_11_label tabindex=0> <span class=md-ellipsis> 计算机网络 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_11_label aria-expanded=false> <label class=md-nav__title for=__nav_11> <span class="md-nav__icon md-icon"></span> 计算机网络 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../computer-networks/computer-networks/ class=md-nav__link> <span class=md-ellipsis> 计算机网络 </span> </a> </li> <li class=md-nav__item> <a href=../computer-networks/Stanford-CS144/ class=md-nav__link> <span class=md-ellipsis> Stanford CS144 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_12> <label class=md-nav__link for=__nav_12 id=__nav_12_label tabindex=0> <span class=md-ellipsis> 数据库系统 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_12_label aria-expanded=false> <label class=md-nav__title for=__nav_12> <span class="md-nav__icon md-icon"></span> 数据库系统 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../database-systems/database-systems/ class=md-nav__link> <span class=md-ellipsis> 数据库系统 </span> </a> </li> <li class=md-nav__item> <a href=../database-systems/CMU15-445-Database-Systems/ class=md-nav__link> <span class=md-ellipsis> CMU 15-445 Database Systems </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_13> <label class=md-nav__link for=__nav_13 id=__nav_13_label tabindex=0> <span class=md-ellipsis> 编译原理与程序语言 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_13_label aria-expanded=false> <label class=md-nav__title for=__nav_13> <span class="md-nav__icon md-icon"></span> 编译原理与程序语言 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../compilers-and-programming-languages/part-1-programming-language-design/ class=md-nav__link> <span class=md-ellipsis> 上篇：程序设计语言的设计 </span> </a> </li> <li class=md-nav__item> <a href=../compilers-and-programming-languages/part-2-compiler-principles/ class=md-nav__link> <span class=md-ellipsis> 下篇：编译原理（教材与比较） </span> </a> </li> <li class=md-nav__item> <a href=../compilers-and-programming-languages/PKU-Minic-Compiler-Practice/ class=md-nav__link> <span class=md-ellipsis> PKU MiniC Compiler Practice </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_14> <label class=md-nav__link for=__nav_14 id=__nav_14_label tabindex=0> <span class=md-ellipsis> 软件工程 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_14_label aria-expanded=false> <label class=md-nav__title for=__nav_14> <span class="md-nav__icon md-icon"></span> 软件工程 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../software-engineering/MIT6.031-Software-Construction/ class=md-nav__link> <span class=md-ellipsis> MIT6.031 Software Construction </span> </a> </li> <li class=md-nav__item> <a href=../software-engineering/modern-software-engineering/ class=md-nav__link> <span class=md-ellipsis> 现代软件工程 </span> </a> </li> <li class=md-nav__item> <a href=../software-engineering/Berkeley-CS169/ class=md-nav__link> <span class=md-ellipsis> Berkeley CS169 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_15> <label class=md-nav__link for=__nav_15 id=__nav_15_label tabindex=0> <span class=md-ellipsis> 计算理论 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_15_label aria-expanded=false> <label class=md-nav__title for=__nav_15> <span class="md-nav__icon md-icon"></span> 计算理论 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../computational-theory/computational-theory/ class=md-nav__link> <span class=md-ellipsis> 计算理论 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_16> <label class=md-nav__link for=__nav_16 id=__nav_16_label tabindex=0> <span class=md-ellipsis> 计算理论与人工智能基础 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_16_label aria-expanded=false> <label class=md-nav__title for=__nav_16> <span class="md-nav__icon md-icon"></span> 计算理论与人工智能基础 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../computational-theory-and-ai-foundations/ai-foundations/ class=md-nav__link> <span class=md-ellipsis> 人工智能基础 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_17> <label class=md-nav__link for=__nav_17 id=__nav_17_label tabindex=0> <span class=md-ellipsis> AI 与 LLM 基础 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_17_label aria-expanded=false> <label class=md-nav__title for=__nav_17> <span class="md-nav__icon md-icon"></span> AI 与 LLM 基础 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../ai-and-llm-foundations/ai-and-llm-foundations/ class=md-nav__link> <span class=md-ellipsis> AI 与 LLM 基础 </span> </a> </li> <li class=md-nav__item> <a href=../ai-and-llm-foundations/Hugging-Face-LLM-Course/ class=md-nav__link> <span class=md-ellipsis> Hugging Face LLM Course </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_18> <label class=md-nav__link for=__nav_18 id=__nav_18_label tabindex=0> <span class=md-ellipsis> 提示工程 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_18_label aria-expanded=false> <label class=md-nav__title for=__nav_18> <span class="md-nav__icon md-icon"></span> 提示工程 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../prompt-engineering/Prompt-Engineering/ class=md-nav__link> <span class=md-ellipsis> Prompt Engineering </span> </a> </li> <li class=md-nav__item> <a href=../prompt-engineering/Context-Engineering/ class=md-nav__link> <span class=md-ellipsis> Context Engineering </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_19> <label class=md-nav__link for=__nav_19 id=__nav_19_label tabindex=0> <span class=md-ellipsis> AI 辅助学习 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_19_label aria-expanded=false> <label class=md-nav__title for=__nav_19> <span class="md-nav__icon md-icon"></span> AI 辅助学习 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../ai-assisted-learning/ai-assisted-learning/ class=md-nav__link> <span class=md-ellipsis> AI 辅助学习 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_20> <label class=md-nav__link for=__nav_20 id=__nav_20_label tabindex=0> <span class=md-ellipsis> AI 辅助软件开发 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_20_label aria-expanded=false> <label class=md-nav__title for=__nav_20> <span class="md-nav__icon md-icon"></span> AI 辅助软件开发 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../ai-assisted-software-development/GitHub-Copilot-App/ class=md-nav__link> <span class=md-ellipsis> GitHub Copilot App </span> </a> </li> <li class=md-nav__item> <a href=../ai-assisted-software-development/harness-engineering/ class=md-nav__link> <span class=md-ellipsis> Harness Engineering </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_21> <label class=md-nav__link for=__nav_21 id=__nav_21_label tabindex=0> <span class=md-ellipsis> 大模型应用开发 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_21_label aria-expanded=false> <label class=md-nav__title for=__nav_21> <span class="md-nav__icon md-icon"></span> 大模型应用开发 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../llm-application-development/llm-application-development/ class=md-nav__link> <span class=md-ellipsis> 大模型应用开发 </span> </a> </li> <li class=md-nav__item> <a href=../llm-application-development/Generative-AI-for-Beginners/ class=md-nav__link> <span class=md-ellipsis> Generative AI for Beginners </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_22> <label class=md-nav__link for=__nav_22 id=__nav_22_label tabindex=0> <span class=md-ellipsis> 检索增强生成与知识工程 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_22_label aria-expanded=false> <label class=md-nav__title for=__nav_22> <span class="md-nav__icon md-icon"></span> 检索增强生成与知识工程 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../rag-and-knowledge-engineering/rag-and-knowledge-engineering/ class=md-nav__link> <span class=md-ellipsis> RAG 与知识工程 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_23> <label class=md-nav__link for=__nav_23 id=__nav_23_label tabindex=0> <span class=md-ellipsis> AI 辅助软件工程 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_23_label aria-expanded=false> <label class=md-nav__title for=__nav_23> <span class="md-nav__icon md-icon"></span> AI 辅助软件工程 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../ai-assisted-software-engineering/ai-assisted-software-engineering/ class=md-nav__link> <span class=md-ellipsis> AI 辅助软件工程 </span> </a> </li> <li class=md-nav__item> <a href=../ai-assisted-software-engineering/GitHub-Copilot-CLI/ class=md-nav__link> <span class=md-ellipsis> GitHub Copilot CLI </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_24> <label class=md-nav__link for=__nav_24 id=__nav_24_label tabindex=0> <span class=md-ellipsis> 智能体工程 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_24_label aria-expanded=false> <label class=md-nav__title for=__nav_24> <span class="md-nav__icon md-icon"></span> 智能体工程 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../agent-engineering/agent-engineering/ class=md-nav__link> <span class=md-ellipsis> 智能体工程 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_25> <label class=md-nav__link for=__nav_25 id=__nav_25_label tabindex=0> <span class=md-ellipsis> AI 评估与可观测性 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_25_label aria-expanded=false> <label class=md-nav__title for=__nav_25> <span class="md-nav__icon md-icon"></span> AI 评估与可观测性 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../ai-evaluation-and-observability/ai-evaluation-and-observability/ class=md-nav__link> <span class=md-ellipsis> AI 评估与可观测性 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_26> <label class=md-nav__link for=__nav_26 id=__nav_26_label tabindex=0> <span class=md-ellipsis> AI 应用部署工程 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_26_label aria-expanded=false> <label class=md-nav__title for=__nav_26> <span class="md-nav__icon md-icon"></span> AI 应用部署工程 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../ai-application-deployment-engineering/ai-application-deployment-engineering/ class=md-nav__link> <span class=md-ellipsis> AI 应用部署工程 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_27> <label class=md-nav__link for=__nav_27 id=__nav_27_label tabindex=0> <span class=md-ellipsis> 人工智能与机器学习 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_27_label aria-expanded=false> <label class=md-nav__title for=__nav_27> <span class="md-nav__icon md-icon"></span> 人工智能与机器学习 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../ai-and-machine-learning/ai-and-machine-learning/ class=md-nav__link> <span class=md-ellipsis> 人工智能与机器学习 </span> </a> </li> <li class=md-nav__item> <a href=../ai-and-machine-learning/easy-rl/ class=md-nav__link> <span class=md-ellipsis> Easy RL 强化学习教程 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_28> <label class=md-nav__link for=__nav_28 id=__nav_28_label tabindex=0> <span class=md-ellipsis> 软件工程与应用开发 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_28_label aria-expanded=false> <label class=md-nav__title for=__nav_28> <span class="md-nav__icon md-icon"></span> 软件工程与应用开发 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../software-engineering-and-application-development/software-engineering-and-application-development/ class=md-nav__link> <span class=md-ellipsis> 软件工程与应用开发 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_29> <label class=md-nav__link for=__nav_29 id=__nav_29_label tabindex=0> <span class=md-ellipsis> 计算机系统 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_29_label aria-expanded=false> <label class=md-nav__title for=__nav_29> <span class="md-nav__icon md-icon"></span> 计算机系统 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../computer-systems/computer-systems/ class=md-nav__link> <span class=md-ellipsis> 计算机系统 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_30> <label class=md-nav__link for=__nav_30 id=__nav_30_label tabindex=0> <span class=md-ellipsis> 分布式系统与云计算 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_30_label aria-expanded=false> <label class=md-nav__title for=__nav_30> <span class="md-nav__icon md-icon"></span> 分布式系统与云计算 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../distributed-systems-and-cloud-computing/distributed-systems-and-cloud-computing/ class=md-nav__link> <span class=md-ellipsis> 分布式系统与云计算 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_31> <label class=md-nav__link for=__nav_31 id=__nav_31_label tabindex=0> <span class=md-ellipsis> 计算机网络与信息安全 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_31_label aria-expanded=false> <label class=md-nav__title for=__nav_31> <span class="md-nav__icon md-icon"></span> 计算机网络与信息安全 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../computer-networks-and-information-security/computer-networks-and-information-security/ class=md-nav__link> <span class=md-ellipsis> 计算机网络与信息安全 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_32> <label class=md-nav__link for=__nav_32 id=__nav_32_label tabindex=0> <span class=md-ellipsis> 计算机视觉 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_32_label aria-expanded=false> <label class=md-nav__title for=__nav_32> <span class="md-nav__icon md-icon"></span> 计算机视觉 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../computer-vision/computer-vision/ class=md-nav__link> <span class=md-ellipsis> 计算机视觉 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_33> <label class=md-nav__link for=__nav_33 id=__nav_33_label tabindex=0> <span class=md-ellipsis> 自然语言处理 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_33_label aria-expanded=false> <label class=md-nav__title for=__nav_33> <span class="md-nav__icon md-icon"></span> 自然语言处理 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../natural-language-processing/natural-language-processing/ class=md-nav__link> <span class=md-ellipsis> 自然语言处理 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_34> <label class=md-nav__link for=__nav_34 id=__nav_34_label tabindex=0> <span class=md-ellipsis> 机器人与自主系统 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_34_label aria-expanded=false> <label class=md-nav__title for=__nav_34> <span class="md-nav__icon md-icon"></span> 机器人与自主系统 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../robotics-and-autonomous-systems/robotics-and-autonomous-systems/ class=md-nav__link> <span class=md-ellipsis> 机器人与自主系统 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_35> <label class=md-nav__link for=__nav_35 id=__nav_35_label tabindex=0> <span class=md-ellipsis> 计算机图形学与游戏开发 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_35_label aria-expanded=false> <label class=md-nav__title for=__nav_35> <span class="md-nav__icon md-icon"></span> 计算机图形学与游戏开发 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../computer-graphics-and-game-development/computer-graphics-and-game-development/ class=md-nav__link> <span class=md-ellipsis> 计算机图形学与游戏开发 </span> </a> </li> </ul> </nav> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_36> <label class=md-nav__link for=__nav_36 id=__nav_36_label tabindex=0> <span class=md-ellipsis> 数据科学与大数据 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_36_label aria-expanded=false> <label class=md-nav__title for=__nav_36> <span class="md-nav__icon md-icon"></span> 数据科学与大数据 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../data-science-and-big-data/data-science-and-big-data/ class=md-nav__link> <span class=md-ellipsis> 数据科学与大数据 </span> </a> </li> </ul> </nav> </li> <li class=md-nav__item> <a href=../career-path-awareness/career-path-awareness/ class=md-nav__link> <span class=md-ellipsis> 职业方向认知 </span> </a> </li> <li class=md-nav__item> <a href=../project-experience-and-portfolio/project-experience-and-portfolio/ class=md-nav__link> <span class=md-ellipsis> 项目经验与作品集 </span> </a> </li> <li class=md-nav__item> <a href=../internships-and-job-search-preparation/internships-and-job-search-preparation/ class=md-nav__link> <span class=md-ellipsis> 实习与求职准备 </span> </a> </li> <li class=md-nav__item> <a href=../research-and-academic-development/research-and-academic-development/ class=md-nav__link> <span class=md-ellipsis> 科研与学术发展 </span> </a> </li> <li class=md-nav__item> <a href=../technical-communication-and-teamwork/technical-communication-and-teamwork/ class=md-nav__link> <span class=md-ellipsis> 技术沟通与团队协作 </span> </a> </li> <li class=md-nav__item> <a href=../lifelong-learning-and-career-growth/lifelong-learning-and-career-growth/ class=md-nav__link> <span class=md-ellipsis> 持续学习与职业成长 </span> </a> </li> <li class="md-nav__item md-nav__item--nested"> <input class="md-nav__toggle md-toggle " type=checkbox id=__nav_43> <label class=md-nav__link for=__nav_43 id=__nav_43_label tabindex=0> <span class=md-ellipsis> 自我革新 </span> <span class="md-nav__icon md-icon"></span> </label> <nav class=md-nav data-md-level=1 aria-labelledby=__nav_43_label aria-expanded=false> <label class=md-nav__title for=__nav_43> <span class="md-nav__icon md-icon"></span> 自我革新 </label> <ul class=md-nav__list data-md-scrollfix> <li class=md-nav__item> <a href=../self-improvement/self-improvement/ class=md-nav__link> <span class=md-ellipsis> Christopher </span> </a> </li> </ul> </nav> </li> </ul> </nav> </div> </div> </div> <div class="md-sidebar md-sidebar--secondary" data-md-component=sidebar data-md-type=toc> <div class=md-sidebar__scrollwrap> <div class=md-sidebar__inner> <nav class="md-nav md-nav--secondary" aria-label=目录> <label class=md-nav__title for=__toc> <span class="md-nav__icon md-icon"></span> 目录 </label> <ul class=md-nav__list data-md-component=toc data-md-scrollfix> <li class=md-nav__item> <a href=#背景 class=md-nav__link> <span class=md-ellipsis> 背景 </span> </a> </li> <li class=md-nav__item> <a href=#分析 class=md-nav__link> <span class=md-ellipsis> 分析 </span> </a> </li> <li class=md-nav__item> <a href=#行动 class=md-nav__link> <span class=md-ellipsis> 行动 </span> </a> <nav class=md-nav aria-label=行动> <ul class=md-nav__list> <li class=md-nav__item> <a href=#把判断力当成第一技能而非写代码 class=md-nav__link> <span class=md-ellipsis> 把“判断力”当成第一技能，而非写代码 </span> </a> </li> <li class=md-nav__item> <a href=#尽早选一个纵深领域让-ai-的通用能力为你所用 class=md-nav__link> <span class=md-ellipsis> 尽早选一个纵深领域，让 AI 的通用能力为你所用 </span> </a> </li> <li class=md-nav__item> <a href=#把-ai-当作一个需要被你管理的初级下属而不是一个替你写作业的工具 class=md-nav__link> <span class=md-ellipsis> 把 AI 当作一个需要被你“管理”的初级下属，而不是一个替你写作业的工具 </span> </a> </li> <li class=md-nav__item> <a href=#用真实的项目构建作品而不是用能跑一次的-demo class=md-nav__link> <span class=md-ellipsis> 用真实的项目构建作品，而不是用能跑一次的 demo </span> </a> </li> <li class=md-nav__item> <a href=#尽早接触安全和对齐 class=md-nav__link> <span class=md-ellipsis> 尽早接触“安全”和“对齐” </span> </a> </li> <li class=md-nav__item> <a href=#最后对基本功保持一种有策略的认真 class=md-nav__link> <span class=md-ellipsis> 最后，对“基本功”保持一种有策略的认真 </span> </a> </li> </ul> </nav> </li> <li class=md-nav__item> <a href=#总结 class=md-nav__link> <span class=md-ellipsis> 总结 </span> </a> </li> </ul> </nav> </div> </div> </div> <div class=md-content data-md-component=content> <article class="md-content__inner md-typeset"> <h1 id=你为什么害怕ai>你为什么害怕AI？<a class=headerlink href=#你为什么害怕ai title="Permanent link">&para;</a></h1> <h2 id=背景>背景<a class=headerlink href=#背景 title="Permanent link">&para;</a></h2> <p>这几年来，随着AI高速的发展，关于AI的讨论也愈演愈烈，一部分人支持AI带来的智能可以让我们的生活更加便捷美好；一部分人却是激进派，他们认为AI的快速发展会取代人类，为人类社会带来毁灭性的打击；剩余的人则不太关心AI的影响，认为不过是同人类历史上其他技术革命一样的改革。</p> <p>最近网上的一段视频广泛的引起了人们对AI的讨论，它是关于一段 Anthropic 员工 Tao Lin 的专访（<a href=https://cellcog.ai/blog/anthropic-tao-lin-permanently-unemployable/ >网址1</a>，<a href=https://x.com/PalisadeAI/status/2123484216587645104>网址2</a>）。专访的视频在 <a href="https://www.youtube.com/watch?v=OPZCQk8jF-I">YouTube</a>，长达一个小时。</p> <p><img alt src=https://cdn.beekka.com/blogimg/asset/202612/bg2026120202.webp></p> <p>Tao Lin先是做自动化对齐研究，后来改做 AI 的安全管理（即防止模型做坏事），目前正在做“安全护栏”，即拦截发给模型的不合法请求（比如制造生物武器、进行黑客攻击）。 他的观点非常激进，认为 AI 的危险性极高，而且马上就要变成现实。所以，他才会站出来，实名接受专访，呼吁大众关注这件事。 他说，这些是他的个人看法。但是，他又说公司同事经常在讨论这些话题，大家的观点很接近。</p> <p>我整理了Tao Lin的主要观点：2027超级智能将至，美中以外国家将失去话语权，未来是极少数控制 AI 的人做出决策，足以颠覆普通人的生活；最可能的结果是：每个人都会失去现有工作，都需要短暂转到其他职业，然后在某个时间点变得完全无法就业，需要依靠国家提供经济支持，再也没有找到工作的希望；AI 公司应该大幅放缓 AI 研究的速度，降到目前大约四分之一的水平；AI 很快就能在个人层面击败你，AI智能体可能是对手，也可能像一个恶霸，你会感觉到它是世界上真实存在的力量。一个非常重要的里程碑是，AI 能够完全自主创造出比自己更聪明的全新 AI。到了那一步，如果你放任不管，它最终会变得比人类更有力量，到那时你就真的必须控制住 AI，而人类已经过了那个还能轻易叫停的阶段；OpenAI 最近在几天内取得了大约相当于过去十年数学研究的进展，而且现在只是刚刚开始加速；许多人在 Anthropic 做研发，是因为他们相信，Anthropic 在安全投入上相对更好，对世界的风险更低，比其他实验室更安全。 这是风险很高的赌注，如果依赖这种“帮 Anthropic 赢下来”的策略，那会非常疯狂，因为 Anthropic 只会比其他实验室安全那么一点点。</p> <h2 id=分析>分析<a class=headerlink href=#分析 title="Permanent link">&para;</a></h2> <p>Tao Lin的观点非常犀利极端，然而，从世界各界学者的研究来分析，无论是从时间上还是技术上来看，Tao Lin的极端想法并不一定能够成为现实。国际劳工组织 2026 年的实证综述明确指出：<strong>“AI 主要重组工作任务，而非消除整个职业”</strong>，工人会把精力重新分配到更不容易被自动化替代的任务上。这可能是目前劳动经济学界最一致的发现之一。</p> <p>我认为目前最有利反对AI替代人类的观点是：职业不是一堆固定任务等着被清空，而是一个由“关键瓶颈任务、责任归属、验证成本、信任关系、物理和社会交互、不断变化的需求”共同撑起来的动态结构；AI 能替掉大量常规任务，但只要还有任务需要人拍板、兜底、担责、验证、处理例外和建立信任，职业就会变形而不是整体消失。</p> <h2 id=行动>行动<a class=headerlink href=#行动 title="Permanent link">&para;</a></h2> <p>尽管Tao Lin的许多想法过于激进极端，但是其中提到的很多观点仍然是值得考虑的，AI对人的潜在影响仍然存在，甚至是直接参与和人的职业的竞争。那么如何在今天找到抗衡AI负面影响的方法，我认为最核心的能力就是：<strong>不要把自己训练成一个“等待被培训的人”，而要尽早成为一个能定义问题、驾驭 AI、对结果负责的“人”。</strong>对于我所在计算机行业而言，便是：<strong>不要把自己训练成一个“等待被培训的写代码的人”，而要尽早成为一个能定义问题、驾驭 AI、对结果负责的“工程师”。</strong>以下是我关于计算机行业的最值得锻炼的能力的见解：</p> <h3 id=把判断力当成第一技能而非写代码>把“判断力”当成第一技能，而非写代码<a class=headerlink href=#把判断力当成第一技能而非写代码 title="Permanent link">&para;</a></h3> <p>ACM《Communications》在2026年的一篇分析中，引述卡内基梅隆大学软件工程研究所的观点，做了一个很清晰的区分：<strong>“coder”（编码者）是在别人划定的边界内（Jira ticket、具体设计）操作的人；“software engineer”（软件工程师）是在模糊空间中工作、去发现和创造那些边界的人</strong>。结论很明显：前者“更可能被 AI 影响甚至取代”。</p> <p>这跟红杉资本2026年的判断一致：未来程序员的核心能力将转向<strong>架构设计、业务抽象、AI管控和代码评审</strong>。Anthropic的报告也指出，“只会写代码”的程序员将被淘汰，具备架构和战略决策能力的人更具竞争力。</p> <p>下一次接到需求或课程项目时，先不要打开编辑器或让 AI 生成代码。用半页纸写清楚四件事：<strong>目标是什么、明确不做什么、验收标准是什么、失败的话后果是什么</strong>。做完一个模块后，花时间写一份简短的架构决策记录（ADR）：当时的约束条件、考虑过哪些备选方案、为什么选了这个。这些动作本身不产生代码，但它们训练的是 AI 目前最弱、也最难替代的东西——<strong>在信息不完整时做出可辩护的取舍</strong>。</p> <p>总之，不要在任何事上都过度依赖AI，尤其是判断上。</p> <h3 id=尽早选一个纵深领域让-ai-的通用能力为你所用>尽早选一个纵深领域，让 AI 的通用能力为你所用<a class=headerlink href=#尽早选一个纵深领域让-ai-的通用能力为你所用 title="Permanent link">&para;</a></h3> <p>有一个判断值得认真对待：<strong>AI 的通用能力越强，具体的领域上下文越值钱</strong>。一个只“做后端”的人，和一个在支付清结算、风控、供应链或数据平台里扎下去的人，面对 AI 时的处境会越来越不同。前者做的事情 AI 越来越能做，后者拥有的业务规则、领域模型和踩过的坑，是 AI 拿不到的上下文。</p> <p>这对本科生来说并非要求你马上选定终身方向，而是<strong>在课程项目和实习中，有意识地往一个具体场景里多走一步</strong>。大一夯实基础、大胆试错；大二锚定方向，产出完整项目作品；大三投身实习。你可以在大二、大三的节点上，开始收窄探索的宽度，而不是一直停留在“什么都学一点”的状态。</p> <h3 id=把-ai-当作一个需要被你管理的初级下属而不是一个替你写作业的工具>把 AI 当作一个需要被你“管理”的初级下属，而不是一个替你写作业的工具<a class=headerlink href=#把-ai-当作一个需要被你管理的初级下属而不是一个替你写作业的工具 title="Permanent link">&para;</a></h3> <p>这是初级岗位变化中最容易被忽略的一点。微软高管在讨论 AI 时代新人培养时指出，<strong>缺乏判断力和上下文理解能力的初级开发者，AI 对他们反而是一种“拖累”</strong>——因为他们难以有效引导、验证和整合 AI 的输出。换句话说，AI 不会自动让一个没有判断力的人变得有判断力，它更可能放大<strong>已经有判断力的人</strong>和<strong>没有判断力的人</strong>之间的差距。</p> <p>Science 杂志2026年的一篇分析也印证了这一点：初级开发者常把 AI 生成的代码当作“试探性方案”塞进项目，只要能跑就不管了；这种工作流会产生“假阳性”——代码孤立看能跑，在真实复杂度和技术债面前却会失败。</p> <p>用 AI 生成任何东西时，走完一个<strong>“生成—深审—复盘”</strong>的闭环。不要只看它能不能跑，能够问：这段代码在什么条件下会出bug？它的错误处理是否合理？它的接口设计是否给未来的修改留了余地？<strong>验证 AI 输出的能力，恰恰依赖于那些看起来“过时”的基本功</strong>——调试、测试设计、性能分析、代码评审、数据库与并发基础。AI 越强，这些基本功越不能省，因为它们是你行使“判断权”的基础。</p> <h3 id=用真实的项目构建作品而不是用能跑一次的-demo>用真实的项目构建作品，而不是用能跑一次的 demo<a class=headerlink href=#用真实的项目构建作品而不是用能跑一次的-demo title="Permanent link">&para;</a></h3> <p>IEEE Computer Society 给早期职业者的建议很务实：<strong>做两到三个真实用户可以使用的 AI 项目</strong>（聊天机器人、RAG 应用、自动化工具），而不是做一个“只成功运行过一次”的演示。“真实可用”和“demo”之间的差距，正是工程判断、部署、错误处理、用户体验和迭代能力的训练场，这些恰恰是 AI 无法替你完成的部分。</p> <p>如果你还没有实习经历，<strong>参与 AI 相关的开源项目是一个性价比很高的起点</strong>。可以从修复文档、补充测试、复现 issue 开始，逐步进入代码贡献。在这个过程中，你会直接面对真实项目的代码规范、评审流程和协作约束——<strong>在 AI 生成代码越来越廉价的环境里，“能在一个有约束的真实系统中可靠地做出贡献”本身就是一种稀缺经历</strong>。</p> <h3 id=尽早接触安全和对齐>尽早接触“安全”和“对齐”<a class=headerlink href=#尽早接触安全和对齐 title="Permanent link">&para;</a></h3> <p>上文提到，对齐不可靠、不能把判断和责任外包给 AI，这一点在技术文献中有较强支撑。对计算机学生来说，这不仅仅是“以后可能做安全方向”的职业选择，更应该是一种<strong>工程素养</strong>。</p> <p>CCF的校友分享中特别提到，随着智能化技术普及，<strong>网络安全的战略地位持续提升，不再是附加成本，而是数字系统运行的底层基石</strong>。你不需要现在就成为对齐研究者，但至少应该在课程项目或自学中了解：AI 系统在哪些条件下会失效、如何设计评测来发现这些失效、人类监督应该在哪些节点介入。<strong>“能识别一个 AI 系统在什么情况下不该被信任”</strong>，会是未来很多工程角色的基础能力。</p> <h3 id=最后对基本功保持一种有策略的认真>最后，对“基本功”保持一种有策略的认真<a class=headerlink href=#最后对基本功保持一种有策略的认真 title="Permanent link">&para;</a></h3> <p>我前文说过“写代码在贬值”，这个方向有据，但需要修正一个可能的误读：<strong>贬值的不是“理解代码如何运行”的能力，而是“把已经想清楚的东西翻译成语法”这项劳动</strong>。当 AI 承担了大部分翻译工作后，<strong>阅读代码、调试排错、理解系统在真实约束下如何行为</strong>的能力反而变得更加关键，因为它是你审计 AI 输出、做出判断的唯一依据。</p> <p>所以，不要因为 AI 能写代码就跳过算法、数据结构、操作系统、网络这些“硬课”。它们的作用正在从“让你亲手写出东西”转变为 <strong>“让你有能力判断 AI 写出的东西是否可信”</strong>。这两件事的价值排序变了，但后者反而更集中了。</p> <h2 id=总结>总结<a class=headerlink href=#总结 title="Permanent link">&para;</a></h2> <p>害怕 AI 可以理解，但更有用的是把恐惧转化为判断力和责任感。AI 能替代很多“怎么做”，但“做什么、为什么做、由谁负责”仍然需要人决定。</p> <aside class=md-source-file> <span class=md-source-file__fact> <span class=md-icon title=最后更新> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg> </span> 2026-12-14 </span> </aside> <script>
+    (function () {
+        const paletteInputs = () =>
+            Array.from(document.querySelectorAll('[data-md-component="palette"] input[data-md-color-media]'));
+
+        const prefersDark = () => {
+            const inputs = paletteInputs();
+            const stored = typeof window.__md_get === 'function' ? __md_get('__palette') : null;
+            const index = stored && typeof stored.index === 'number'
+                ? stored.index
+                : inputs.findIndex(input => matchMedia(input.getAttribute('data-md-color-media')).matches);
+            const input = inputs[index];
+            if (input) return input.getAttribute('data-md-color-scheme') === 'slate';
+            return document.body.getAttribute('data-md-color-scheme') === 'slate';
+        };
+
+        const giscusTheme = () => (prefersDark() ? 'dark' : 'light');
+
+        const attrs = {
+            'data-repo': 'George-102/AICS_Learning_Guide',
+            'data-repo-id': 'R_kgDOVgPv1Q',
+            'data-category': 'Announcements',
+            'data-category-id': 'DIC_kwDOVgPv1c4DKOYp',
+            'data-mapping': 'pathname',
+            'data-strict': '0',
+            'data-reactions-enabled': '1',
+            'data-emit-metadata': '0',
+            'data-input-position': 'bottom',
+            'data-theme': giscusTheme(),
+            'data-lang': 'zh-CN'
+        };
+
+        const script = document.createElement('script');
+        script.src = 'https://giscus.app/client.js';
+        script.async = true;
+        script.crossOrigin = 'anonymous';
+        Object.entries(attrs).forEach(([key, value]) => script.setAttribute(key, value));
+        document.currentScript.parentElement.appendChild(script);
+
+        let frame = null;
+
+        const applyTheme = () => {
+            if (!frame || !frame.contentWindow) return;
+            frame.contentWindow.postMessage(
+                { giscus: { setConfig: { theme: giscusTheme() } } },
+                'https://giscus.app'
+            );
+        };
+
+        const frameObserver = new MutationObserver((mutations, obs) => {
+            const el = document.querySelector('iframe.giscus-frame');
+            if (!el) return;
+            frame = el;
+            frame.addEventListener('load', applyTheme);
+            applyTheme();
+            obs.disconnect();
+        });
+        frameObserver.observe(document.body, { childList: true, subtree: true });
+
+        new MutationObserver(applyTheme).observe(document.body, {
+            attributes: true,
+            attributeFilter: ['data-md-color-scheme']
+        });
+    })();
+</script> </article> </div> <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script> <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script> </div> <button type=button class="md-top md-icon" data-md-component=top hidden> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg> 回到页面顶部 </button> </main> <footer class=md-footer> <nav class="md-footer__inner md-grid" aria-label=页脚> <a href=../ai-cs-learning-plan/ class="md-footer__link md-footer__link--prev" aria-label="上一页: 一份仅供参考的学习规划"> <div class="md-footer__button md-icon"> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 24 24"><path d="M2 12A10 10 0 0 1 12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12m16-1h-8l3.5-3.5-1.42-1.42L6.16 12l5.92 5.92 1.42-1.42L10 13h8z"/></svg> </div> <div class=md-footer__title> <span class=md-footer__direction> 上一页 </span> <div class=md-ellipsis> 一份仅供参考的学习规划 </div> </div> </a> <a href=../tools-and-skills/learning-to-ask/ class="md-footer__link md-footer__link--next" aria-label="下一页: 学会提问"> <div class=md-footer__title> <span class=md-footer__direction> 下一页 </span> <div class=md-ellipsis> 学会提问 </div> </div> <div class="md-footer__button md-icon"> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 24 24"><path d="M22 12a10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2a10 10 0 0 1 10 10M6 13h8l-3.5 3.5 1.42 1.42L17.84 12l-5.92-5.92L10.5 7.5 14 11H6z"/></svg> </div> </a> </nav> <div class="md-footer-meta md-typeset"> <div class="md-footer-meta__inner md-grid"> <div class=md-copyright> <div class=md-copyright__highlight> Copyright &copy; 2026-present <a href=https://github.com/George-102 target=_blank rel="noopener noreferrer">Christopher Chang</a> </div> Made with <a href=https://squidfunk.github.io/mkdocs-material/ target=_blank rel=noopener> Material for MkDocs </a> </div> <div class=md-social> <a href=https://github.com/George-102/AICS_Learning_Guide/ target=_blank rel=noopener title=github.com class=md-social__link> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 512 512"><!-- Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg> </a> </div> </div> </div> </footer> </div> <div class=md-dialog data-md-component=dialog> <div class="md-dialog__inner md-typeset"></div> </div> <script id=__config type=application/json>{"annotate": null, "base": "..", "features": ["header.autohide", "navigation.tracking", "navigation.top", "navigation.footer", "toc.follow", "search.highlight", "search.share", "search.suggest", "content.code.annotate", "content.code.copy", "content.tooltips", "content.tabs.link", "content.image.lightbox", "content.image.zoom", "content.image.caption", "announce.dismiss", "comments"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script> <script src=../assets/javascripts/bundle.a5f9d56c.min.js></script> <script src=../js/open_in_new_tab.js></script> </body> </html>
