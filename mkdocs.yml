@@ -113,6 +113,7 @@ plugins:
             前言: Foreword
             如何使用这本指南: How to Use This Guide
             一份仅供参考的学习规划: A Learning Plan For Reference Only
+            为什么你害怕AI?: Why are you afraid of ai?
 
             工具和技能: Tools and Skills
             学会提问: Learning to Ask
@@ -227,115 +228,116 @@ exclude_docs: |
 
 nav:
   - 前言: "index.md"
-  - 如何使用这本指南: "使用指南.md"
-  - 一份仅供参考的学习规划: "AI-CS学习规划.md"
+  - 如何使用这本指南: "user-guide.md"
+  - 一份仅供参考的学习规划: "ai-cs-learning-plan.md"
+  - 为什么你害怕AI?: "why-are-you-afraid-of-ai.md"
 
   - 工具和技能:
-      - 学会提问: "工具和技能/学会提问.md"
-      - 魔法: "工具和技能/魔法.md"
-      - Shell: "工具和技能/Shell.md"
-      - 开发环境与编辑器: "工具和技能/开发环境与编辑器.md"
-      - 编程语言的开发工具链: "工具和技能/编程语言的开发工具链.md"
-      - Git: "工具和技能/git.md"
-      - Markdown: "工具和技能/Markdown.md"
-      - Docker: "工具和技能/Docker.md"
-      - "Vim/Emacs": "工具和技能/VimOrEmacs.md"
-      - Latex: "工具和技能/latex.md"
+      - 学会提问: "tools-and-skills/learning-to-ask.md"
+      - 魔法: "tools-and-skills/magic.md"
+      - Shell: "tools-and-skills/Shell.md"
+      - 开发环境与编辑器: "tools-and-skills/development-environments-and-editors.md"
+      - 编程语言的开发工具链: "tools-and-skills/programming-language-toolchains.md"
+      - Git: "tools-and-skills/git.md"
+      - Markdown: "tools-and-skills/Markdown.md"
+      - Docker: "tools-and-skills/Docker.md"
+      - "Vim/Emacs": "tools-and-skills/VimOrEmacs.md"
+      - Latex: "tools-and-skills/latex.md"
 
   # 计算机科学基础
   - 数学基础:
-      - 微积分: "数学基础/微积分.md"
-      - "MIT 18.06 Linear Algebra": "数学基础/MIT 18.06 Linear Algebra.md"
-      - 离散数学: "数学基础/离散数学.md"
-      - "Stanford CS103": "数学基础/Stanford CS103.md"
-      - 概率论与数理统计: "数学基础/概率论与数理统计.md"
+      - 微积分: "mathematics/calculus.md"
+      - "MIT 18.06 Linear Algebra": "mathematics/MIT-18.06-Linear-Algebra.md"
+      - 离散数学: "mathematics/discrete-mathematics.md"
+      - "Stanford CS103": "mathematics/Stanford-CS103.md"
+      - 概率论与数理统计: "mathematics/probability-and-statistics.md"
   - 程序设计基础:
-      - C: "程序设计基础/C.md"
+      - C: "programming-basics/C.md"
   - 数据结构和算法:
-      - "Hello 算法": "数据结构和算法/hello-algo.md"
-      - "OI Wiki": "数据结构和算法/oi-wiki.md"
-      - "CS61B Data Structures": "数据结构和算法/CS61B-Data-Structures.md"
+      - "Hello 算法": "data-structures-and-algorithms/hello-algo.md"
+      - "OI Wiki": "data-structures-and-algorithms/oi-wiki.md"
+      - "CS61B Data Structures": "data-structures-and-algorithms/CS61B-Data-Structures.md"
   - 数字逻辑与计算机组成:
-      - 数字逻辑: "数字逻辑与计算机组成/数字逻辑.md"
-      - Nand2Tetris: "数字逻辑与计算机组成/Nand2Tetris.md"
-      - "计算机是怎样跑起来的（阅读路线）": "数字逻辑与计算机组成/计算机是怎样跑起来的.md"
-      - "CS61C Computer Organization": "数字逻辑与计算机组成/CS61C-Computer-Organization.md"
+      - 数字逻辑: "digital-logic-and-computer-organization/digital-logic.md"
+      - Nand2Tetris: "digital-logic-and-computer-organization/Nand2Tetris.md"
+      - "计算机是怎样跑起来的（阅读路线）": "digital-logic-and-computer-organization/how-computers-work.md"
+      - "CS61C Computer Organization": "digital-logic-and-computer-organization/CS61C-Computer-Organization.md"
   - 操作系统:
-      - 操作系统: "操作系统/操作系统.md"
-      - "MIT 6.1810 Operating System Engineering": "操作系统/MIT6.1810-Operating-System-Engineering.md"
+      - 操作系统: "operating-systems/operating-systems.md"
+      - "MIT 6.1810 Operating System Engineering": "operating-systems/MIT6.1810-Operating-System-Engineering.md"
   - 计算机网络:
-      - 计算机网络: "计算机网络/计算机网络.md"
-      - "Stanford CS144": "计算机网络/Stanford-CS144.md"
+      - 计算机网络: "computer-networks/computer-networks.md"
+      - "Stanford CS144": "computer-networks/Stanford-CS144.md"
   - 数据库系统:
-      - 数据库系统: "数据库系统/数据库系统.md"
-      - "CMU 15-445 Database Systems": "数据库系统/CMU15-445-Database-Systems.md"
+      - 数据库系统: "database-systems/database-systems.md"
+      - "CMU 15-445 Database Systems": "database-systems/CMU15-445-Database-Systems.md"
   - 编译原理与程序语言:
-      - "上篇：程序设计语言的设计": "编译原理与程序语言/上篇-程序设计语言的设计.md"
-      - "下篇：编译原理（教材与比较）": "编译原理与程序语言/下篇-编译原理.md"
-      - "PKU MiniC Compiler Practice": "编译原理与程序语言/PKU-Minic-Compiler-Practice.md"
+      - "上篇：程序设计语言的设计": "compilers-and-programming-languages/part-1-programming-language-design.md"
+      - "下篇：编译原理（教材与比较）": "compilers-and-programming-languages/part-2-compiler-principles.md"
+      - "PKU MiniC Compiler Practice": "compilers-and-programming-languages/PKU-Minic-Compiler-Practice.md"
   - 软件工程:
-      - "MIT6.031 Software Construction": "软件工程/MIT6.031-Software Construction.md"
-      - 现代软件工程: "软件工程/现代软件工程.md"
-      - "Berkeley CS169": "软件工程/Berkeley-CS169.md"
+      - "MIT6.031 Software Construction": "software-engineering/MIT6.031-Software-Construction.md"
+      - 现代软件工程: "software-engineering/modern-software-engineering.md"
+      - "Berkeley CS169": "software-engineering/Berkeley-CS169.md"
   - 计算理论:
-      - 计算理论: "计算理论/计算理论.md"
+      - 计算理论: "computational-theory/computational-theory.md"
   - 计算理论与人工智能基础:
-      - 人工智能基础: "计算理论与人工智能基础/人工智能基础.md"
+      - 人工智能基础: "computational-theory-and-ai-foundations/ai-foundations.md"
   
   # AI 时代工程能力
   - "AI 与 LLM 基础":
-      - "AI 与 LLM 基础": "AI与LLM基础/AI与LLM基础.md"
-      - "Hugging Face LLM Course": "AI与LLM基础/Hugging-Face-LLM-Course.md"
+      - "AI 与 LLM 基础": "ai-and-llm-foundations/ai-and-llm-foundations.md"
+      - "Hugging Face LLM Course": "ai-and-llm-foundations/Hugging-Face-LLM-Course.md"
   - 提示工程:
-      - "Prompt Engineering": "提示工程/Prompt-Engineering.md"
-      - "Context Engineering": "提示工程/Context-Engineering.md"
+      - "Prompt Engineering": "prompt-engineering/Prompt-Engineering.md"
+      - "Context Engineering": "prompt-engineering/Context-Engineering.md"
   - "AI 辅助学习":
-      - "AI 辅助学习": "AI辅助学习/AI辅助学习.md"
+      - "AI 辅助学习": "ai-assisted-learning/ai-assisted-learning.md"
   - "AI 辅助软件开发":
-      - "GitHub Copilot App": "AI辅助软件开发/GitHub-Copilot-App.md"
-      - "Harness Engineering": "AI辅助软件开发/harness-engineering.md"
+      - "GitHub Copilot App": "ai-assisted-software-development/GitHub-Copilot-App.md"
+      - "Harness Engineering": "ai-assisted-software-development/harness-engineering.md"
   - 大模型应用开发:
-      - "大模型应用开发": "大模型应用开发/大模型应用开发.md"
-      - "Generative AI for Beginners": "大模型应用开发/Generative-AI-for-Beginners.md"
+      - "大模型应用开发": "llm-application-development/llm-application-development.md"
+      - "Generative AI for Beginners": "llm-application-development/Generative-AI-for-Beginners.md"
   - 检索增强生成与知识工程:
-      - "RAG 与知识工程": "检索增强生成与知识工程/RAG与知识工程.md"
+      - "RAG 与知识工程": "rag-and-knowledge-engineering/rag-and-knowledge-engineering.md"
   - "AI 辅助软件工程":
-      - "AI 辅助软件工程": "AI辅助软件工程/AI辅助软件工程.md"
-      - "GitHub Copilot CLI": "AI辅助软件工程/GitHub-Copilot-CLI.md"
+      - "AI 辅助软件工程": "ai-assisted-software-engineering/ai-assisted-software-engineering.md"
+      - "GitHub Copilot CLI": "ai-assisted-software-engineering/GitHub-Copilot-CLI.md"
   - 智能体工程:
-      - "智能体工程": "智能体工程/智能体工程.md"
+      - "智能体工程": "agent-engineering/agent-engineering.md"
   - "AI 评估与可观测性":
-      - "AI 评估与可观测性": "AI评估与可观测性/AI评估与可观测性.md"
+      - "AI 评估与可观测性": "ai-evaluation-and-observability/ai-evaluation-and-observability.md"
   - "AI 应用部署工程":
-      - "AI 应用部署工程": "AI应用部署工程/AI应用部署工程.md"
+      - "AI 应用部署工程": "ai-application-deployment-engineering/ai-application-deployment-engineering.md"
   - 人工智能与机器学习:
-      - 人工智能与机器学习: "人工智能与机器学习/人工智能与机器学习.md"
-      - "Easy RL 强化学习教程": "人工智能与机器学习/easy-rl.md"
+      - 人工智能与机器学习: "ai-and-machine-learning/ai-and-machine-learning.md"
+      - "Easy RL 强化学习教程": "ai-and-machine-learning/easy-rl.md"
   - 软件工程与应用开发:
-      - 软件工程与应用开发: "软件工程与应用开发/软件工程与应用开发.md"
+      - 软件工程与应用开发: "software-engineering-and-application-development/software-engineering-and-application-development.md"
   - 计算机系统:
-      - 计算机系统: "计算机系统/计算机系统.md"
+      - 计算机系统: "computer-systems/computer-systems.md"
   - 分布式系统与云计算:
-      - 分布式系统与云计算: "分布式系统与云计算/分布式系统与云计算.md"
+      - 分布式系统与云计算: "distributed-systems-and-cloud-computing/distributed-systems-and-cloud-computing.md"
   - 计算机网络与信息安全:
-      - 计算机网络与信息安全: "计算机网络与信息安全/计算机网络与信息安全.md"
+      - 计算机网络与信息安全: "computer-networks-and-information-security/computer-networks-and-information-security.md"
   - 计算机视觉:
-      - 计算机视觉: "计算机视觉/计算机视觉.md"
+      - 计算机视觉: "computer-vision/computer-vision.md"
   - 自然语言处理:
-      - 自然语言处理: "自然语言处理/自然语言处理.md"
+      - 自然语言处理: "natural-language-processing/natural-language-processing.md"
   - 机器人与自主系统:
-      - 机器人与自主系统: "机器人与自主系统/机器人与自主系统.md"
+      - 机器人与自主系统: "robotics-and-autonomous-systems/robotics-and-autonomous-systems.md"
   - 计算机图形学与游戏开发:
-      - 计算机图形学与游戏开发: "计算机图形学与游戏开发/计算机图形学与游戏开发.md"
+      - 计算机图形学与游戏开发: "computer-graphics-and-game-development/computer-graphics-and-game-development.md"
   - 数据科学与大数据:
-      - 数据科学与大数据: "数据科学与大数据/数据科学与大数据.md"
+      - 数据科学与大数据: "data-science-and-big-data/data-science-and-big-data.md"
 
-  - 职业方向认知: "职业方向认知/职业方向认知.md"
-  - 项目经验与作品集: "项目经验与作品集/项目经验与作品集.md"
-  - 实习与求职准备: "实习与求职准备/实习与求职准备.md"
-  - 科研与学术发展: "科研与学术发展/科研与学术发展.md"
-  - 技术沟通与团队协作: "技术沟通与团队协作/技术沟通与团队协作.md"
-  - 持续学习与职业成长: "持续学习与职业成长/持续学习与职业成长.md"
+  - 职业方向认知: "career-path-awareness/career-path-awareness.md"
+  - 项目经验与作品集: "project-experience-and-portfolio/project-experience-and-portfolio.md"
+  - 实习与求职准备: "internships-and-job-search-preparation/internships-and-job-search-preparation.md"
+  - 科研与学术发展: "research-and-academic-development/research-and-academic-development.md"
+  - 技术沟通与团队协作: "technical-communication-and-teamwork/technical-communication-and-teamwork.md"
+  - 持续学习与职业成长: "lifelong-learning-and-career-growth/lifelong-learning-and-career-growth.md"
 
   - 自我革新:
-      - Christopher: "自我革新/自我革新.md"
+      - Christopher: "self-improvement/self-improvement.md"
